@@ -1,24 +1,22 @@
 # Job market summary
 
-_Generated automatically from `data/` for **2026-11-27**. Do not edit by hand._
+_Generated automatically from `data/` for **2026-11-28**. Do not edit by hand._
 
-**3 new postings** today matched the search criteria in [`config/criteria.json`](config/criteria.json) and had not been seen on any earlier day.
+**0 new postings** today matched the search criteria in [`config/criteria.json`](config/criteria.json) and had not been seen on any earlier day.
 
 ## Sources today
 
 | Source | Fetched | Matched criteria | New |
 | --- | --- | --- | --- |
-| greenhouse | 2800 | 41 | 3 |
+| greenhouse | 2802 | 39 | 0 |
 | lever | 418 | 3 | 0 |
-| remotive | 17 | 6 | 0 |
+| remotive | 16 | 6 | 0 |
 | arbeitnow | 900 | 0 | 0 |
 | hn | 151 | 37 | 0 |
 
 ## Top companies today
 
-| Company | New postings |
-| --- | --- |
-| Stripe | 3 |
+_No new postings today._
 
 ## Top skills (last 30 days)
 
@@ -26,36 +24,36 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 
 | Skill | Postings |
 | --- | --- |
-| ai | 12 |
-| ruby | 8 |
-| react | 6 |
-| ml | 5 |
-| typescript | 5 |
-| javascript | 4 |
-| next.js | 4 |
-| node | 4 |
-| rails | 4 |
-| .net | 3 |
-| angular | 3 |
+| ai | 11 |
+| ruby | 7 |
+| react | 5 |
+| ml | 4 |
+| typescript | 4 |
 | aws | 3 |
-| c# | 3 |
-| golang | 3 |
-| java | 3 |
+| javascript | 3 |
+| next.js | 3 |
+| node | 3 |
+| rails | 3 |
+| .net | 2 |
+| angular | 2 |
+| azure | 2 |
+| c# | 2 |
+| gcp | 2 |
 
 ## Top companies (last 30 days)
 
 | Company | New postings |
 | --- | --- |
-| Stripe | 12 |
-| Reddit | 8 |
+| Stripe | 10 |
 | Robinhood | 7 |
 | ElevenLabs | 6 |
 | Gusto, Inc. | 6 |
+| Reddit | 6 |
 | Vercel | 6 |
 | Discord | 4 |
 | gitlab | 4 |
 | Camunda | 3 |
-| Lemon.io | 3 |
+| Fivetran | 2 |
 
 ## 30-day trend
 
@@ -63,6 +61,7 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 
 | Date | New postings | Remote | Top skill |
 | --- | --- | --- | --- |
+| 2026-11-28 | 0 | — | — |
 | 2026-11-27 | 3 | 0% | — |
 | 2026-11-26 | 1 | 100% | — |
 | 2026-11-25 | 6 | 33% | — |
@@ -92,4 +91,3 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 | 2026-11-01 | 1 | 100% | ruby |
 | 2026-10-31 | 3 | 100% | ai |
 | 2026-10-30 | 2 | 100% | ruby |
-| 2026-10-29 | 5 | 60% | .net |
