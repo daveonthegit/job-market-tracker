@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T21:23:17.586Z",
+  "sources": [
+    {
+      "source": "greenhouse",
+      "fetched": 2802,
+      "matched": 38,
+      "new": 0
+    },
+    {
+      "source": "lever",
+      "fetched": 418,
+      "matched": 3,
+      "new": 0
+    },
+    {
+      "source": "remotive",
+      "fetched": 16,
+      "matched": 5,
+      "new": 0
+    },
+    {
+      "source": "arbeitnow",
+      "fetched": 900,
+      "matched": 1,
+      "new": 1
+    },
+    {
+      "source": "hn",
+      "fetched": 150,
+      "matched": 37,
+      "new": 0
+    }
+  ],
+  "postings": [
+    {
+      "id": "arbeitnow:remote-senior-backend-engineer-core-devops-434401",
+      "source": "arbeitnow",
+      "company": "gitlab",
+      "title": "Senior Backend Engineer, Core DevOps",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-senior-backend-engineer-core-devops-434401",
+      "postedAt": "2026-11-29T06:55:23.000Z",
+      "tags": [
+        "devops engineering"
+      ]
+    }
+  ]
+}

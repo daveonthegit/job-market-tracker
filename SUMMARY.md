@@ -1,22 +1,24 @@
 # Job market summary
 
-_Generated automatically from `data/` for **2026-11-28**. Do not edit by hand._
+_Generated automatically from `data/` for **2026-11-29**. Do not edit by hand._
 
-**0 new postings** today matched the search criteria in [`config/criteria.json`](config/criteria.json) and had not been seen on any earlier day.
+**1 new postings** today matched the search criteria in [`config/criteria.json`](config/criteria.json) and had not been seen on any earlier day.
 
 ## Sources today
 
 | Source | Fetched | Matched criteria | New |
 | --- | --- | --- | --- |
-| greenhouse | 2802 | 39 | 0 |
+| greenhouse | 2802 | 38 | 0 |
 | lever | 418 | 3 | 0 |
-| remotive | 16 | 6 | 0 |
-| arbeitnow | 900 | 0 | 0 |
-| hn | 151 | 37 | 0 |
+| remotive | 16 | 5 | 0 |
+| arbeitnow | 900 | 1 | 1 |
+| hn | 150 | 37 | 0 |
 
 ## Top companies today
 
-_No new postings today._
+| Company | New postings |
+| --- | --- |
+| gitlab | 1 |
 
 ## Top skills (last 30 days)
 
@@ -25,7 +27,7 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 | Skill | Postings |
 | --- | --- |
 | ai | 11 |
-| ruby | 7 |
+| ruby | 6 |
 | react | 5 |
 | ml | 4 |
 | typescript | 4 |
@@ -61,6 +63,7 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 
 | Date | New postings | Remote | Top skill |
 | --- | --- | --- | --- |
+| 2026-11-29 | 1 | 100% | — |
 | 2026-11-28 | 0 | — | — |
 | 2026-11-27 | 3 | 0% | — |
 | 2026-11-26 | 1 | 100% | — |
@@ -90,4 +93,3 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 | 2026-11-02 | 15 | 53% | ai |
 | 2026-11-01 | 1 | 100% | ruby |
 | 2026-10-31 | 3 | 100% | ai |
-| 2026-10-30 | 2 | 100% | ruby |
