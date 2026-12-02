@@ -1,24 +1,32 @@
 # Job market summary
 
-_Generated automatically from `data/` for **2026-12-01**. Do not edit by hand._
+_Generated automatically from `data/` for **2026-12-02**. Do not edit by hand._
 
-**1 new postings** today matched the search criteria in [`config/criteria.json`](config/criteria.json) and had not been seen on any earlier day.
+**9 new postings** today matched the search criteria in [`config/criteria.json`](config/criteria.json) and had not been seen on any earlier day.
 
 ## Sources today
 
 | Source | Fetched | Matched criteria | New |
 | --- | --- | --- | --- |
-| greenhouse | 2797 | 38 | 1 |
-| lever | 416 | 3 | 0 |
-| remotive | 15 | 5 | 0 |
+| greenhouse | 2807 | 38 | 0 |
+| lever | 419 | 3 | 0 |
+| remotive | 16 | 6 | 0 |
 | arbeitnow | 900 | 0 | 0 |
-| hn | 149 | 37 | 0 |
+| hn | 58 | 13 | 9 |
 
 ## Top companies today
 
 | Company | New postings |
 | --- | --- |
-| Vercel | 1 |
+| BREAKFAST Studio | 1 |
+| Grafana Labs | 1 |
+| Grist Labs | 1 |
+| Mary & Pip | 1 |
+| Sluicebox | 1 |
+| Synteq | 1 |
+| The Smyth Group | 1 |
+| WireScreen | 1 |
+| WorkWhile | 1 |
 
 ## Top skills (last 30 days)
 
@@ -26,11 +34,11 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 
 | Skill | Postings |
 | --- | --- |
-| ai | 10 |
+| ai | 8 |
+| react | 5 |
 | ruby | 5 |
-| react | 4 |
+| node | 4 |
 | ml | 3 |
-| node | 3 |
 | rails | 3 |
 | typescript | 3 |
 | .net | 2 |
@@ -48,10 +56,10 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 | --- | --- |
 | Stripe | 10 |
 | Robinhood | 7 |
-| Vercel | 7 |
 | ElevenLabs | 6 |
 | Gusto, Inc. | 6 |
 | Reddit | 6 |
+| Vercel | 6 |
 | Discord | 4 |
 | gitlab | 3 |
 | Fivetran | 2 |
@@ -63,6 +71,7 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 
 | Date | New postings | Remote | Top skill |
 | --- | --- | --- | --- |
+| 2026-12-02 | 9 | 67% | ai |
 | 2026-12-01 | 1 | 100% | — |
 | 2026-11-30 | — | — | — |
 | 2026-11-29 | 1 | 100% | — |
@@ -92,4 +101,3 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 | 2026-11-05 | 3 | 0% | ai |
 | 2026-11-04 | 5 | 60% | — |
 | 2026-11-03 | 16 | 69% | ai |
-| 2026-11-02 | 15 | 53% | ai |

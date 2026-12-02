@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T11:53:44.129Z",
+  "sources": [
+    {
+      "source": "greenhouse",
+      "fetched": 2807,
+      "matched": 38,
+      "new": 0
+    },
+    {
+      "source": "lever",
+      "fetched": 419,
+      "matched": 3,
+      "new": 0
+    },
+    {
+      "source": "remotive",
+      "fetched": 16,
+      "matched": 6,
+      "new": 0
+    },
+    {
+      "source": "arbeitnow",
+      "fetched": 900,
+      "matched": 0,
+      "new": 0
+    },
+    {
+      "source": "hn",
+      "fetched": 58,
+      "matched": 13,
+      "new": 9
+    }
+  ],
+  "postings": [
+    {
+      "id": "hn:50716658",
+      "source": "hn",
+      "company": "WireScreen",
+      "title": "Senior Software Engineer (Backend) & Senior Machine Learning Engineer",
+      "location": "NYC - hybrid",
+      "remote": false,
+      "url": "https://news.ycombinator.com/item?id=50716658",
+      "postedAt": "2026-12-01T16:03:37.000Z",
+      "tags": []
+    },
+    {
+      "id": "hn:50716799",
+      "source": "hn",
+      "company": "BREAKFAST Studio",
+      "title": "Senior Software Engineer",
+      "location": "Brooklyn, NYC (ONSITE)",
+      "remote": false,
+      "url": "https://news.ycombinator.com/item?id=50716799",
+      "postedAt": "2026-12-01T16:11:39.000Z",
+      "tags": []
+    },
+    {
+      "id": "hn:50716993",
+      "source": "hn",
+      "company": "Grist Labs",
+      "title": "Software Engineer",
+      "location": "NYC OR REMOTE",
+      "remote": true,
+      "url": "https://news.ycombinator.com/item?id=50716993",
+      "postedAt": "2026-12-01T16:25:07.000Z",
+      "tags": []
+    },
+    {
+      "id": "hn:50717722",
+      "source": "hn",
+      "company": "Synteq",
+      "title": "Junior Network Administrator, SRE/SWE, Growth Generalist, Sysadmins, Technical Support",
+      "location": "Austin, TX & Chicago, IL / ONSITE / REMOTE (US)",
+      "remote": true,
+      "url": "https://news.ycombinator.com/item?id=50717722",
+      "postedAt": "2026-12-01T17:14:11.000Z",
+      "tags": []
+    },
+    {
+      "id": "hn:50718246",
+      "source": "hn",
+      "company": "The Smyth Group",
+      "title": "Senior Fullstack Software Engineer (React / Node.js)",
+      "location": "REMOTE (US only)",
+      "remote": true,
+      "url": "https://news.ycombinator.com/item?id=50718246",
+      "postedAt": "2026-12-01T17:44:33.000Z",
+      "tags": []
+    },
+    {
+      "id": "hn:50722370",
+      "source": "hn",
+      "company": "Mary & Pip",
+      "title": "Full-Stack Software Engineer",
+      "location": "REMOTE US",
+      "remote": true,
+      "url": "https://news.ycombinator.com/item?id=50722370",
+      "postedAt": "2026-12-01T23:09:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "hn:50722965",
+      "source": "hn",
+      "company": "Sluicebox",
+      "title": "Senior AI Product Engineer",
+      "location": "REMOTE (US)",
+      "remote": true,
+      "url": "https://news.ycombinator.com/item?id=50722965",
+      "postedAt": "2026-12-01T23:58:19.000Z",
+      "tags": []
+    },
+    {
+      "id": "hn:50724853",
+      "source": "hn",
+      "company": "WorkWhile",
+      "title": "Senior Software Engineers (Backend, Full Stack)",
+      "location": "San Francisco, New York, Toronto / Hybrid",
+      "remote": false,
+      "url": "https://news.ycombinator.com/item?id=50724853",
+      "postedAt": "2026-12-02T04:03:47.000Z",
+      "tags": []
+    },
+    {
+      "id": "hn:50726835",
+      "source": "hn",
+      "company": "Grafana Labs",
+      "title": "Senior Fullstack Engineer",
+      "location": "Remote (US/Canada)",
+      "remote": true,
+      "url": "https://news.ycombinator.com/item?id=50726835",
+      "postedAt": "2026-12-02T09:02:48.000Z",
+      "tags": []
+    }
+  ]
+}
