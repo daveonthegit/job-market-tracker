@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T15:58:14.437Z",
+  "sources": [
+    {
+      "source": "greenhouse",
+      "fetched": 2830,
+      "matched": 39,
+      "new": 4
+    },
+    {
+      "source": "lever",
+      "fetched": 421,
+      "matched": 2,
+      "new": 0
+    },
+    {
+      "source": "remotive",
+      "fetched": 15,
+      "matched": 6,
+      "new": 0
+    },
+    {
+      "source": "arbeitnow",
+      "fetched": 900,
+      "matched": 1,
+      "new": 1
+    },
+    {
+      "source": "hn",
+      "fetched": 103,
+      "matched": 24,
+      "new": 10
+    }
+  ],
+  "postings": [
+    {
+      "id": "greenhouse:reddit:8415139",
+      "source": "greenhouse",
+      "company": "Reddit",
+      "title": "Full-Stack Software Engineer, Signals",
+      "location": "Remote - United States",
+      "remote": true,
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8415139",
+      "postedAt": "2026-12-03T00:45:26.000Z",
+      "tags": []
+    },
+    {
+      "id": "greenhouse:reddit:8433650",
+      "source": "greenhouse",
+      "company": "Reddit",
+      "title": "Senior Software Engineer",
+      "location": "New York City, NY",
+      "remote": false,
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8433650",
+      "postedAt": "2026-12-02T19:42:03.000Z",
+      "tags": []
+    },
+    {
+      "id": "greenhouse:robinhood:8406591",
+      "source": "greenhouse",
+      "company": "Robinhood",
+      "title": "Software Engineer, Agentic Trading",
+      "location": "Menlo Park, CA; New York, NY",
+      "remote": false,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8406591?t=gh_src=&gh_jid=8406591",
+      "postedAt": "2026-12-02T19:26:47.000Z",
+      "tags": []
+    },
+    {
+      "id": "greenhouse:gusto:8311020",
+      "source": "greenhouse",
+      "company": "Gusto, Inc.",
+      "title": "Staff Software Engineer, Compliance Intelligence",
+      "location": "New York, NY - Hybrid; San Francisco, CA - Hybrid",
+      "remote": false,
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8311020",
+      "postedAt": "2026-12-02T20:19:34.000Z",
+      "tags": []
+    },
+    {
+      "id": "arbeitnow:remote-backend-engineer-go-primitives-workflow-engine-124170",
+      "source": "arbeitnow",
+      "company": "gitlab",
+      "title": "Backend Engineer (Go), Primitives: Workflow Engine",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-backend-engineer-go-primitives-workflow-engine-124170",
+      "postedAt": "2026-12-03T03:55:20.000Z",
+      "tags": [
+        "architecture engineering"
+      ]
+    },
+    {
+      "id": "hn:50718487",
+      "source": "hn",
+      "company": "Tether / Holepunch",
+      "title": "Senior Node.js Software Engineer",
+      "location": "100% Remote Worldwide",
+      "remote": true,
+      "url": "https://news.ycombinator.com/item?id=50718487",
+      "postedAt": "2026-12-01T17:58:24.000Z",
+      "tags": []
+    },
+    {
+      "id": "hn:50729251",
+      "source": "hn",
+      "company": "Trivium China",
+      "title": "Senior Full Stack Developer",
+      "location": "REMOTE (US)",
+      "remote": true,
+      "url": "https://news.ycombinator.com/item?id=50729251",
+      "postedAt": "2026-12-02T14:11:31.000Z",
+      "tags": []
+    },
+    {
+      "id": "hn:50734347",
+      "source": "hn",
+      "company": "Rho",
+      "title": "Software Engineer",
+      "location": "NYC (Soho) / ONSITE",
+      "remote": false,
+      "url": "https://news.ycombinator.com/item?id=50734347",
+      "postedAt": "2026-12-02T19:18:28.000Z",
+      "tags": []
+    },
+    {
+      "id": "hn:50734973",
+      "source": "hn",
+      "company": "Scorecard",
+      "title": "Founding Software Engineer, Research Engineer",
+      "location": "San Francisco / ONSITE",
+      "remote": false,
+      "url": "https://news.ycombinator.com/item?id=50734973",
+      "postedAt": "2026-12-02T19:55:31.000Z",
+      "tags": []
+    },
+    {
+      "id": "hn:50735983",
+      "source": "hn",
+      "company": "Silkline",
+      "title": "Software Engineer, Deployment Strategist",
+      "location": "Seattle, Chicago / ONSITE",
+      "remote": false,
+      "url": "https://news.ycombinator.com/item?id=50735983",
+      "postedAt": "2026-12-02T20:52:30.000Z",
+      "tags": []
+    },
+    {
+      "id": "hn:50737585",
+      "source": "hn",
+      "company": "Autodesk",
+      "title": "Senior Software Developer + Principal Developer, Agentic Platform",
+      "location": "HYBRID: Toronto, Canada + San Francisco, CA",
+      "remote": false,
+      "url": "https://news.ycombinator.com/item?id=50737585",
+      "postedAt": "2026-12-02T22:43:49.000Z",
+      "tags": []
+    },
+    {
+      "id": "hn:50740289",
+      "source": "hn",
+      "company": "Artificial Analysis",
+      "title": "Full Stack, AI/ML, Member of Technical Staff, Forward Deployed Engineer, Robotics",
+      "location": "San Francisco or Melbourne, Australia / ONSITE",
+      "remote": false,
+      "url": "https://news.ycombinator.com/item?id=50740289",
+      "postedAt": "2026-12-03T03:18:55.000Z",
+      "tags": []
+    },
+    {
+      "id": "hn:50740610",
+      "source": "hn",
+      "company": "Cribl",
+      "title": "Staff / Senior Staff Software Engineer, AI Systems",
+      "location": "REMOTE (US)",
+      "remote": true,
+      "url": "https://news.ycombinator.com/item?id=50740610",
+      "postedAt": "2026-12-03T04:05:24.000Z",
+      "tags": []
+    },
+    {
+      "id": "hn:50741134",
+      "source": "hn",
+      "company": "ArtCraft",
+      "title": "Senior Backend Engineers",
+      "location": "SF (Onsite)",
+      "remote": false,
+      "url": "https://news.ycombinator.com/item?id=50741134",
+      "postedAt": "2026-12-03T05:30:38.000Z",
+      "tags": []
+    },
+    {
+      "id": "hn:50746187",
+      "source": "hn",
+      "company": "Taskade",
+      "title": "AI Forward Deployed Engineer, Full Stack Engineer, Front-end Engineer, Product Designer, Product Growth, Community /…",
+      "location": "San Francisco / Singapore / REMOTE",
+      "remote": true,
+      "url": "https://news.ycombinator.com/item?id=50746187",
+      "postedAt": "2026-12-03T14:26:34.000Z",
+      "tags": []
+    }
+  ]
+}

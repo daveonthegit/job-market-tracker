@@ -1,32 +1,33 @@
 # Job market summary
 
-_Generated automatically from `data/` for **2026-12-02**. Do not edit by hand._
+_Generated automatically from `data/` for **2026-12-03**. Do not edit by hand._
 
-**9 new postings** today matched the search criteria in [`config/criteria.json`](config/criteria.json) and had not been seen on any earlier day.
+**15 new postings** today matched the search criteria in [`config/criteria.json`](config/criteria.json) and had not been seen on any earlier day.
 
 ## Sources today
 
 | Source | Fetched | Matched criteria | New |
 | --- | --- | --- | --- |
-| greenhouse | 2807 | 38 | 0 |
-| lever | 419 | 3 | 0 |
-| remotive | 16 | 6 | 0 |
-| arbeitnow | 900 | 0 | 0 |
-| hn | 58 | 13 | 9 |
+| greenhouse | 2830 | 39 | 4 |
+| lever | 421 | 2 | 0 |
+| remotive | 15 | 6 | 0 |
+| arbeitnow | 900 | 1 | 1 |
+| hn | 103 | 24 | 10 |
 
 ## Top companies today
 
 | Company | New postings |
 | --- | --- |
-| BREAKFAST Studio | 1 |
-| Grafana Labs | 1 |
-| Grist Labs | 1 |
-| Mary & Pip | 1 |
-| Sluicebox | 1 |
-| Synteq | 1 |
-| The Smyth Group | 1 |
-| WireScreen | 1 |
-| WorkWhile | 1 |
+| Reddit | 2 |
+| ArtCraft | 1 |
+| Artificial Analysis | 1 |
+| Autodesk | 1 |
+| Cribl | 1 |
+| gitlab | 1 |
+| Gusto, Inc. | 1 |
+| Rho | 1 |
+| Robinhood | 1 |
+| Scorecard | 1 |
 
 ## Top skills (last 30 days)
 
@@ -34,11 +35,11 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 
 | Skill | Postings |
 | --- | --- |
-| ai | 8 |
+| ai | 10 |
+| node | 5 |
 | react | 5 |
 | ruby | 5 |
-| node | 4 |
-| ml | 3 |
+| ml | 4 |
 | rails | 3 |
 | typescript | 3 |
 | .net | 2 |
@@ -55,15 +56,15 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 | Company | New postings |
 | --- | --- |
 | Stripe | 10 |
-| Robinhood | 7 |
-| ElevenLabs | 6 |
-| Gusto, Inc. | 6 |
+| Robinhood | 8 |
+| Gusto, Inc. | 7 |
 | Reddit | 6 |
-| Vercel | 6 |
+| ElevenLabs | 5 |
 | Discord | 4 |
-| gitlab | 3 |
+| gitlab | 4 |
+| Vercel | 4 |
 | Fivetran | 2 |
-| Hozah | 2 |
+| Lemon.io | 2 |
 
 ## 30-day trend
 
@@ -71,6 +72,7 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 
 | Date | New postings | Remote | Top skill |
 | --- | --- | --- | --- |
+| 2026-12-03 | 15 | 40% | ai |
 | 2026-12-02 | 9 | 67% | ai |
 | 2026-12-01 | 1 | 100% | — |
 | 2026-11-30 | — | — | — |
@@ -100,4 +102,3 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 | 2026-11-06 | 3 | 33% | ai |
 | 2026-11-05 | 3 | 0% | ai |
 | 2026-11-04 | 5 | 60% | — |
-| 2026-11-03 | 16 | 69% | ai |
