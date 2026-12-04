@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T21:31:54.084Z",
+  "sources": [
+    {
+      "source": "greenhouse",
+      "fetched": 2829,
+      "matched": 31,
+      "new": 1
+    },
+    {
+      "source": "lever",
+      "fetched": 429,
+      "matched": 2,
+      "new": 0
+    },
+    {
+      "source": "remotive",
+      "fetched": 16,
+      "matched": 6,
+      "new": 0
+    },
+    {
+      "source": "arbeitnow",
+      "fetched": 900,
+      "matched": 2,
+      "new": 0
+    },
+    {
+      "source": "hn",
+      "fetched": 117,
+      "matched": 26,
+      "new": 1
+    }
+  ],
+  "postings": [
+    {
+      "id": "greenhouse:gusto:8230900",
+      "source": "greenhouse",
+      "company": "Gusto, Inc.",
+      "title": "Staff Software Engineer, Unified Service Platform",
+      "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+      "remote": false,
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8230900",
+      "postedAt": "2026-12-03T17:51:00.000Z",
+      "tags": []
+    },
+    {
+      "id": "hn:50761026",
+      "source": "hn",
+      "company": "Intrinio",
+      "title": "Senior Full Stack Engineer",
+      "location": "Remote (US)",
+      "remote": true,
+      "url": "https://news.ycombinator.com/item?id=50761026",
+      "postedAt": "2026-12-04T14:11:56.000Z",
+      "tags": []
+    }
+  ]
+}

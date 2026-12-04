@@ -1,33 +1,25 @@
 # Job market summary
 
-_Generated automatically from `data/` for **2026-12-03**. Do not edit by hand._
+_Generated automatically from `data/` for **2026-12-04**. Do not edit by hand._
 
-**15 new postings** today matched the search criteria in [`config/criteria.json`](config/criteria.json) and had not been seen on any earlier day.
+**2 new postings** today matched the search criteria in [`config/criteria.json`](config/criteria.json) and had not been seen on any earlier day.
 
 ## Sources today
 
 | Source | Fetched | Matched criteria | New |
 | --- | --- | --- | --- |
-| greenhouse | 2830 | 39 | 4 |
-| lever | 421 | 2 | 0 |
-| remotive | 15 | 6 | 0 |
-| arbeitnow | 900 | 1 | 1 |
-| hn | 103 | 24 | 10 |
+| greenhouse | 2829 | 31 | 1 |
+| lever | 429 | 2 | 0 |
+| remotive | 16 | 6 | 0 |
+| arbeitnow | 900 | 2 | 0 |
+| hn | 117 | 26 | 1 |
 
 ## Top companies today
 
 | Company | New postings |
 | --- | --- |
-| Reddit | 2 |
-| ArtCraft | 1 |
-| Artificial Analysis | 1 |
-| Autodesk | 1 |
-| Cribl | 1 |
-| gitlab | 1 |
 | Gusto, Inc. | 1 |
-| Rho | 1 |
-| Robinhood | 1 |
-| Scorecard | 1 |
+| Intrinio | 1 |
 
 ## Top skills (last 30 days)
 
@@ -56,15 +48,15 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 | Company | New postings |
 | --- | --- |
 | Stripe | 10 |
-| Robinhood | 8 |
-| Gusto, Inc. | 7 |
-| Reddit | 6 |
+| Gusto, Inc. | 8 |
+| Robinhood | 7 |
 | ElevenLabs | 5 |
+| Reddit | 5 |
 | Discord | 4 |
 | gitlab | 4 |
 | Vercel | 4 |
-| Fivetran | 2 |
 | Lemon.io | 2 |
+| Newsweek | 2 |
 
 ## 30-day trend
 
@@ -72,6 +64,7 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 
 | Date | New postings | Remote | Top skill |
 | --- | --- | --- | --- |
+| 2026-12-04 | 2 | 50% | — |
 | 2026-12-03 | 15 | 40% | ai |
 | 2026-12-02 | 9 | 67% | ai |
 | 2026-12-01 | 1 | 100% | — |
@@ -101,4 +94,3 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 | 2026-11-07 | 0 | — | — |
 | 2026-11-06 | 3 | 33% | ai |
 | 2026-11-05 | 3 | 0% | ai |
-| 2026-11-04 | 5 | 60% | — |
