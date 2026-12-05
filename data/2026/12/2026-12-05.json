@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T21:21:56.437Z",
+  "sources": [
+    {
+      "source": "greenhouse",
+      "fetched": 2840,
+      "matched": 29,
+      "new": 0
+    },
+    {
+      "source": "lever",
+      "fetched": 430,
+      "matched": 1,
+      "new": 0
+    },
+    {
+      "source": "remotive",
+      "fetched": 15,
+      "matched": 6,
+      "new": 0
+    },
+    {
+      "source": "arbeitnow",
+      "fetched": 900,
+      "matched": 0,
+      "new": 0
+    },
+    {
+      "source": "hn",
+      "fetched": 119,
+      "matched": 27,
+      "new": 1
+    }
+  ],
+  "postings": [
+    {
+      "id": "hn:50769237",
+      "source": "hn",
+      "company": "DocsDocs Technologies",
+      "title": "Software Engineer (AI / Automation)",
+      "location": "REMOTE (US or India)",
+      "remote": true,
+      "url": "https://news.ycombinator.com/item?id=50769237",
+      "postedAt": "2026-12-05T01:36:54.000Z",
+      "tags": []
+    }
+  ]
+}
