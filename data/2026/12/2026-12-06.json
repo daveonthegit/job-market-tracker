@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T21:23:47.193Z",
+  "sources": [
+    {
+      "source": "greenhouse",
+      "fetched": 2839,
+      "matched": 29,
+      "new": 0
+    },
+    {
+      "source": "lever",
+      "fetched": 430,
+      "matched": 0,
+      "new": 0
+    },
+    {
+      "source": "remotive",
+      "fetched": 14,
+      "matched": 6,
+      "new": 0
+    },
+    {
+      "source": "arbeitnow",
+      "fetched": 900,
+      "matched": 2,
+      "new": 2
+    },
+    {
+      "source": "hn",
+      "fetched": 121,
+      "matched": 29,
+      "new": 2
+    }
+  ],
+  "postings": [
+    {
+      "id": "arbeitnow:remote-software-engineer-treasury-21336",
+      "source": "arbeitnow",
+      "company": "Lithic",
+      "title": "Software Engineer, Treasury",
+      "location": "Remote - USA, Canada (British Columbia or Ontario), or Europe (Czech Republic, or Poland)",
+      "remote": false,
+      "url": "https://www.arbeitnow.nl/jobs/companies/lithic/remote-software-engineer-treasury-21336",
+      "postedAt": "2026-12-05T21:55:32.000Z",
+      "tags": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "arbeitnow:remote-senior-software-engineer-product-platform-334160",
+      "source": "arbeitnow",
+      "company": "Lithic",
+      "title": "Senior Software Engineer, Product Platform",
+      "location": "Remote - USA, Canada (British Columbia or Ontario), or Europe (Czech Republic, or Poland)",
+      "remote": false,
+      "url": "https://www.arbeitnow.nl/jobs/companies/lithic/remote-senior-software-engineer-product-platform-334160",
+      "postedAt": "2026-12-05T21:55:32.000Z",
+      "tags": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "hn:50779805",
+      "source": "hn",
+      "company": "Akademeia Technologies",
+      "title": "Senior Full-Stack Engineer (React, TypeScript, Supabase)",
+      "location": "Remote (Americas or Europe)",
+      "remote": true,
+      "url": "https://news.ycombinator.com/item?id=50779805",
+      "postedAt": "2026-12-06T01:09:06.000Z",
+      "tags": []
+    },
+    {
+      "id": "hn:50785111",
+      "source": "hn",
+      "company": "AI Sound Lab",
+      "title": "Full Stack Product Engineering Lead (TS, Next.js, Cloudflare, Postgres)",
+      "location": "REMOTE",
+      "remote": true,
+      "url": "https://news.ycombinator.com/item?id=50785111",
+      "postedAt": "2026-12-06T16:31:42.000Z",
+      "tags": []
+    }
+  ]
+}

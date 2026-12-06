@@ -1,24 +1,26 @@
 # Job market summary
 
-_Generated automatically from `data/` for **2026-12-05**. Do not edit by hand._
+_Generated automatically from `data/` for **2026-12-06**. Do not edit by hand._
 
-**1 new postings** today matched the search criteria in [`config/criteria.json`](config/criteria.json) and had not been seen on any earlier day.
+**4 new postings** today matched the search criteria in [`config/criteria.json`](config/criteria.json) and had not been seen on any earlier day.
 
 ## Sources today
 
 | Source | Fetched | Matched criteria | New |
 | --- | --- | --- | --- |
-| greenhouse | 2840 | 29 | 0 |
-| lever | 430 | 1 | 0 |
-| remotive | 15 | 6 | 0 |
-| arbeitnow | 900 | 0 | 0 |
-| hn | 119 | 27 | 1 |
+| greenhouse | 2839 | 29 | 0 |
+| lever | 430 | 0 | 0 |
+| remotive | 14 | 6 | 0 |
+| arbeitnow | 900 | 2 | 2 |
+| hn | 121 | 29 | 2 |
 
 ## Top companies today
 
 | Company | New postings |
 | --- | --- |
-| DocsDocs Technologies | 1 |
+| Lithic | 2 |
+| AI Sound Lab | 1 |
+| Akademeia Technologies | 1 |
 
 ## Top skills (last 30 days)
 
@@ -26,13 +28,14 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 
 | Skill | Postings |
 | --- | --- |
-| ai | 10 |
+| ai | 9 |
+| react | 6 |
 | node | 5 |
-| react | 5 |
 | ruby | 5 |
 | ml | 4 |
+| typescript | 4 |
+| next.js | 3 |
 | rails | 3 |
-| typescript | 3 |
 | .net | 2 |
 | angular | 2 |
 | aws | 2 |
@@ -40,7 +43,6 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 | c# | 2 |
 | gcp | 2 |
 | golang | 2 |
-| java | 2 |
 
 ## Top companies (last 30 days)
 
@@ -52,10 +54,10 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 | ElevenLabs | 5 |
 | Reddit | 5 |
 | Discord | 4 |
-| gitlab | 4 |
+| gitlab | 3 |
 | Vercel | 3 |
 | Lemon.io | 2 |
-| Newsweek | 2 |
+| Lithic | 2 |
 
 ## 30-day trend
 
@@ -63,6 +65,7 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 
 | Date | New postings | Remote | Top skill |
 | --- | --- | --- | --- |
+| 2026-12-06 | 4 | 50% | next.js |
 | 2026-12-05 | 1 | 100% | ai |
 | 2026-12-04 | 2 | 50% | — |
 | 2026-12-03 | 15 | 40% | ai |
@@ -92,4 +95,3 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 | 2026-11-09 | 5 | 60% | ai |
 | 2026-11-08 | 6 | 100% | ruby |
 | 2026-11-07 | 0 | — | — |
-| 2026-11-06 | 3 | 33% | ai |
