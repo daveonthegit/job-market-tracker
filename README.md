@@ -17,9 +17,9 @@ and stored in this repo as plain JSON.
 ## Latest snapshot
 
 <!-- snapshot:start -->
-**Latest snapshot:** 2026-12-06 · **4** new postings · **97** over the last 30 days (28 snapshots)
+**Latest snapshot:** 2026-12-08 · **0** new postings · **91** over the last 30 days (27 snapshots)
 
-Top skills (30 days): ai, react, node, ruby, ml. See [SUMMARY.md](SUMMARY.md) for the full breakdown.
+Top skills (30 days): ai, node, react, ml, typescript. See [SUMMARY.md](SUMMARY.md) for the full breakdown.
 <!-- snapshot:end -->
 
 The section above and [SUMMARY.md](SUMMARY.md) (today's count, top companies,
