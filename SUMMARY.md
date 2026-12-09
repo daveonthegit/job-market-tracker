@@ -1,22 +1,28 @@
 # Job market summary
 
-_Generated automatically from `data/` for **2026-12-08**. Do not edit by hand._
+_Generated automatically from `data/` for **2026-12-09**. Do not edit by hand._
 
-**0 new postings** today matched the search criteria in [`config/criteria.json`](config/criteria.json) and had not been seen on any earlier day.
+**6 new postings** today matched the search criteria in [`config/criteria.json`](config/criteria.json) and had not been seen on any earlier day.
 
 ## Sources today
 
 | Source | Fetched | Matched criteria | New |
 | --- | --- | --- | --- |
-| greenhouse | 2845 | 26 | 0 |
-| lever | 425 | 0 | 0 |
-| remotive | 14 | 6 | 0 |
-| arbeitnow | 900 | 2 | 0 |
-| hn | 125 | 29 | 0 |
+| greenhouse | 2845 | 28 | 3 |
+| lever | 428 | 0 | 0 |
+| remotive | 15 | 6 | 0 |
+| arbeitnow | 900 | 4 | 2 |
+| hn | 128 | 29 | 1 |
 
 ## Top companies today
 
-_No new postings today._
+| Company | New postings |
+| --- | --- |
+| Ideasoft | 2 |
+| GitLab | 1 |
+| Gusto, Inc. | 1 |
+| Serendy | 1 |
+| Stripe | 1 |
 
 ## Top skills (last 30 days)
 
@@ -24,9 +30,9 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 
 | Skill | Postings |
 | --- | --- |
-| ai | 9 |
-| node | 5 |
-| react | 5 |
+| ai | 8 |
+| node | 6 |
+| react | 6 |
 | ml | 4 |
 | typescript | 4 |
 | next.js | 3 |
@@ -44,16 +50,16 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 
 | Company | New postings |
 | --- | --- |
-| Stripe | 10 |
+| Stripe | 11 |
 | Gusto, Inc. | 8 |
 | Robinhood | 7 |
 | Reddit | 5 |
 | Discord | 4 |
 | gitlab | 3 |
 | Vercel | 3 |
+| Ideasoft | 2 |
 | Lemon.io | 2 |
 | Lithic | 2 |
-| Newsweek | 2 |
 
 ## 30-day trend
 
@@ -61,6 +67,7 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 
 | Date | New postings | Remote | Top skill |
 | --- | --- | --- | --- |
+| 2026-12-09 | 6 | 67% | node |
 | 2026-12-08 | 0 | — | — |
 | 2026-12-07 | — | — | — |
 | 2026-12-06 | 4 | 50% | next.js |
@@ -90,4 +97,3 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 | 2026-11-12 | 6 | 67% | node |
 | 2026-11-11 | 2 | 100% | — |
 | 2026-11-10 | 0 | — | — |
-| 2026-11-09 | 5 | 60% | ai |

@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T00:12:44.088Z",
+  "sources": [
+    {
+      "source": "greenhouse",
+      "fetched": 2845,
+      "matched": 28,
+      "new": 3
+    },
+    {
+      "source": "lever",
+      "fetched": 428,
+      "matched": 0,
+      "new": 0
+    },
+    {
+      "source": "remotive",
+      "fetched": 15,
+      "matched": 6,
+      "new": 0
+    },
+    {
+      "source": "arbeitnow",
+      "fetched": 900,
+      "matched": 4,
+      "new": 2
+    },
+    {
+      "source": "hn",
+      "fetched": 128,
+      "matched": 29,
+      "new": 1
+    }
+  ],
+  "postings": [
+    {
+      "id": "greenhouse:stripe:8318506",
+      "source": "greenhouse",
+      "company": "Stripe",
+      "title": "Software Engineer, Terminal Developer Productivity",
+      "location": "US - San Francisco, Seattle, New York City",
+      "remote": false,
+      "url": "https://stripe.com/jobs/search?gh_jid=8318506",
+      "postedAt": "2026-12-08T22:29:44.000Z",
+      "tags": []
+    },
+    {
+      "id": "greenhouse:gitlab:8952867002",
+      "source": "greenhouse",
+      "company": "GitLab",
+      "title": "Intermediate Backend Engineer",
+      "location": "Remote, Canada; Remote, United States",
+      "remote": true,
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8952867002",
+      "postedAt": "2026-12-08T21:24:49.000Z",
+      "tags": []
+    },
+    {
+      "id": "greenhouse:gusto:8417564",
+      "source": "greenhouse",
+      "company": "Gusto, Inc.",
+      "title": "Staff Software Engineer, Gustie Assist",
+      "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+      "remote": false,
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8417564",
+      "postedAt": "2026-12-08T17:47:07.000Z",
+      "tags": []
+    },
+    {
+      "id": "arbeitnow:remote-nodejs-engineer-blockchain-experience-383696",
+      "source": "arbeitnow",
+      "company": "Ideasoft",
+      "title": "Node.js Engineer (blockchain experience)",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://www.arbeitnow.com/jobs/companies/ideasoft/remote-nodejs-engineer-blockchain-experience-383696",
+      "postedAt": "2026-12-08T12:40:18.000Z",
+      "tags": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "arbeitnow:remote-frontend-engineer-310503",
+      "source": "arbeitnow",
+      "company": "Ideasoft",
+      "title": "Frontend Engineer",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://www.arbeitnow.com/jobs/companies/ideasoft/remote-frontend-engineer-310503",
+      "postedAt": "2026-12-08T12:40:18.000Z",
+      "tags": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "hn:50807781",
+      "source": "hn",
+      "company": "Serendy",
+      "title": "Two roles: Senior Mobile Engineer (React Native/Expo) + Senior Backend Engineer (Supabase/Postgres, partner product f…",
+      "location": "REMOTE",
+      "remote": true,
+      "url": "https://news.ycombinator.com/item?id=50807781",
+      "postedAt": "2026-12-08T13:12:30.000Z",
+      "tags": []
+    }
+  ]
+}
