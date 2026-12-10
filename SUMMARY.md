@@ -1,28 +1,29 @@
 # Job market summary
 
-_Generated automatically from `data/` for **2026-12-09**. Do not edit by hand._
+_Generated automatically from `data/` for **2026-12-10**. Do not edit by hand._
 
-**6 new postings** today matched the search criteria in [`config/criteria.json`](config/criteria.json) and had not been seen on any earlier day.
+**8 new postings** today matched the search criteria in [`config/criteria.json`](config/criteria.json) and had not been seen on any earlier day.
 
 ## Sources today
 
 | Source | Fetched | Matched criteria | New |
 | --- | --- | --- | --- |
-| greenhouse | 2845 | 28 | 3 |
-| lever | 428 | 0 | 0 |
-| remotive | 15 | 6 | 0 |
-| arbeitnow | 900 | 4 | 2 |
-| hn | 128 | 29 | 1 |
+| greenhouse | 2861 | 33 | 6 |
+| lever | 325 | 0 | 0 |
+| remotive | 13 | 6 | 0 |
+| arbeitnow | 900 | 5 | 0 |
+| hn | 136 | 31 | 2 |
 
 ## Top companies today
 
 | Company | New postings |
 | --- | --- |
-| Ideasoft | 2 |
+| Dropbox | 2 |
+| Reddit | 2 |
 | GitLab | 1 |
-| Gusto, Inc. | 1 |
-| Serendy | 1 |
-| Stripe | 1 |
+| Machina | 1 |
+| Robinhood | 1 |
+| Vasona / HiringCafe | 1 |
 
 ## Top skills (last 30 days)
 
@@ -52,14 +53,14 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 | --- | --- |
 | Stripe | 11 |
 | Gusto, Inc. | 8 |
-| Robinhood | 7 |
-| Reddit | 5 |
+| Robinhood | 8 |
+| Reddit | 7 |
 | Discord | 4 |
 | gitlab | 3 |
 | Vercel | 3 |
+| Dropbox | 2 |
+| GitLab | 2 |
 | Ideasoft | 2 |
-| Lemon.io | 2 |
-| Lithic | 2 |
 
 ## 30-day trend
 
@@ -67,6 +68,7 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 
 | Date | New postings | Remote | Top skill |
 | --- | --- | --- | --- |
+| 2026-12-10 | 8 | 38% | — |
 | 2026-12-09 | 6 | 67% | node |
 | 2026-12-08 | 0 | — | — |
 | 2026-12-07 | — | — | — |
@@ -96,4 +98,3 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 | 2026-11-13 | 7 | 43% | .net |
 | 2026-11-12 | 6 | 67% | node |
 | 2026-11-11 | 2 | 100% | — |
-| 2026-11-10 | 0 | — | — |

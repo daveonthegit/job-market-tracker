@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T04:21:01.732Z",
+  "sources": [
+    {
+      "source": "greenhouse",
+      "fetched": 2861,
+      "matched": 33,
+      "new": 6
+    },
+    {
+      "source": "lever",
+      "fetched": 325,
+      "matched": 0,
+      "new": 0
+    },
+    {
+      "source": "remotive",
+      "fetched": 13,
+      "matched": 6,
+      "new": 0
+    },
+    {
+      "source": "arbeitnow",
+      "fetched": 900,
+      "matched": 5,
+      "new": 0
+    },
+    {
+      "source": "hn",
+      "fetched": 136,
+      "matched": 31,
+      "new": 2
+    }
+  ],
+  "postings": [
+    {
+      "id": "greenhouse:gitlab:8965449002",
+      "source": "greenhouse",
+      "company": "GitLab",
+      "title": "Staff Backend Engineer, Unified Search and Query API",
+      "location": "Remote, United States",
+      "remote": true,
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8965449002",
+      "postedAt": "2026-12-09T17:07:18.000Z",
+      "tags": []
+    },
+    {
+      "id": "greenhouse:reddit:8460679",
+      "source": "greenhouse",
+      "company": "Reddit",
+      "title": "Software Engineer",
+      "location": "New York City, NY",
+      "remote": false,
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8460679",
+      "postedAt": "2026-12-09T15:05:36.000Z",
+      "tags": []
+    },
+    {
+      "id": "greenhouse:reddit:8460571",
+      "source": "greenhouse",
+      "company": "Reddit",
+      "title": "Staff Software Engineer, Ads Privacy",
+      "location": "San Francisco, CA",
+      "remote": false,
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8460571",
+      "postedAt": "2026-12-09T15:00:44.000Z",
+      "tags": []
+    },
+    {
+      "id": "greenhouse:dropbox:8443107",
+      "source": "greenhouse",
+      "company": "Dropbox",
+      "title": "Staff Backend Product Software Engineer, Tigris Agent Cloud",
+      "location": "Remote - US: All locations",
+      "remote": true,
+      "url": "https://jobs.dropbox.com/listing/8443107?gh_jid=8443107",
+      "postedAt": "2026-12-09T23:28:11.000Z",
+      "tags": []
+    },
+    {
+      "id": "greenhouse:dropbox:8469714",
+      "source": "greenhouse",
+      "company": "Dropbox",
+      "title": "Staff Infrastructure Software Engineer, Tigris Agent Cloud",
+      "location": "Remote - US: All locations",
+      "remote": true,
+      "url": "https://jobs.dropbox.com/listing/8469714?gh_jid=8469714",
+      "postedAt": "2026-12-09T19:48:03.000Z",
+      "tags": []
+    },
+    {
+      "id": "greenhouse:robinhood:8438502",
+      "source": "greenhouse",
+      "company": "Robinhood",
+      "title": "Senior Full Stack Engineer, Credit Cards",
+      "location": "Menlo Park, CA; New York, NY",
+      "remote": false,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8438502?t=gh_src=&gh_jid=8438502",
+      "postedAt": "2026-12-09T05:27:02.000Z",
+      "tags": []
+    },
+    {
+      "id": "hn:50821599",
+      "source": "hn",
+      "company": "Vasona / HiringCafe",
+      "title": "Full-Stack Engineer",
+      "location": "San Francisco Bay Area, CA",
+      "remote": false,
+      "url": "https://news.ycombinator.com/item?id=50821599",
+      "postedAt": "2026-12-09T12:06:11.000Z",
+      "tags": []
+    },
+    {
+      "id": "hn:50828100",
+      "source": "hn",
+      "company": "Machina",
+      "title": "Software Engineer",
+      "location": "San Francisco, CA / ONSITE",
+      "remote": false,
+      "url": "https://news.ycombinator.com/item?id=50828100",
+      "postedAt": "2026-12-09T20:08:11.000Z",
+      "tags": []
+    }
+  ]
+}
