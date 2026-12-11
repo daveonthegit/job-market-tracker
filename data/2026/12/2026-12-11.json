@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T06:41:26.692Z",
+  "sources": [
+    {
+      "source": "greenhouse",
+      "fetched": 2866,
+      "matched": 33,
+      "new": 1
+    },
+    {
+      "source": "lever",
+      "fetched": 324,
+      "matched": 0,
+      "new": 0
+    },
+    {
+      "source": "remotive",
+      "fetched": 14,
+      "matched": 5,
+      "new": 0
+    },
+    {
+      "source": "arbeitnow",
+      "fetched": 900,
+      "matched": 4,
+      "new": 4
+    },
+    {
+      "source": "hn",
+      "fetched": 142,
+      "matched": 33,
+      "new": 2
+    }
+  ],
+  "postings": [
+    {
+      "id": "greenhouse:gitlab:8952874002",
+      "source": "greenhouse",
+      "company": "GitLab",
+      "title": "Senior Backend Engineer",
+      "location": "Remote, United States",
+      "remote": true,
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8952874002",
+      "postedAt": "2026-12-10T23:44:39.000Z",
+      "tags": []
+    },
+    {
+      "id": "arbeitnow:remote-staff-backend-engineer-sf-extensibility-and-ecosystem-386572",
+      "source": "arbeitnow",
+      "company": "gitlab",
+      "title": "Staff Backend Engineer, SF Extensibility and Ecosystem",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-staff-backend-engineer-sf-extensibility-and-ecosystem-386572",
+      "postedAt": "2026-12-10T18:55:23.000Z",
+      "tags": [
+        "ai engineering"
+      ]
+    },
+    {
+      "id": "arbeitnow:remote-senior-backend-engineer-419205",
+      "source": "arbeitnow",
+      "company": "gitlab",
+      "title": "Senior Backend Engineer",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-senior-backend-engineer-419205",
+      "postedAt": "2026-12-10T18:55:22.000Z",
+      "tags": [
+        "engineering - generalist"
+      ]
+    },
+    {
+      "id": "arbeitnow:remote-intermediate-backend-engineer-301847",
+      "source": "arbeitnow",
+      "company": "gitlab",
+      "title": "Intermediate Backend Engineer",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-intermediate-backend-engineer-301847",
+      "postedAt": "2026-12-10T18:55:22.000Z",
+      "tags": [
+        "engineering - generalist"
+      ]
+    },
+    {
+      "id": "arbeitnow:remote-associate-backend-engineer-381608",
+      "source": "arbeitnow",
+      "company": "gitlab",
+      "title": "Associate Backend Engineer",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-associate-backend-engineer-381608",
+      "postedAt": "2026-12-10T18:55:22.000Z",
+      "tags": [
+        "engineering - generalist"
+      ]
+    },
+    {
+      "id": "hn:50841946",
+      "source": "hn",
+      "company": "Taskdesk",
+      "title": "Software Engineer, Student Software Engineer (part-time), Open Source Developer Advocate (part-time)",
+      "location": "REMOTE (US or anywhere)",
+      "remote": true,
+      "url": "https://news.ycombinator.com/item?id=50841946",
+      "postedAt": "2026-12-10T18:20:19.000Z",
+      "tags": []
+    },
+    {
+      "id": "hn:50844602",
+      "source": "hn",
+      "company": "Multifactor",
+      "title": "Senior Software Engineer, Agent Infrastructure; Senior Full-Stack Engineer",
+      "location": "San Francisco / ONSITE",
+      "remote": false,
+      "url": "https://news.ycombinator.com/item?id=50844602",
+      "postedAt": "2026-12-10T21:15:19.000Z",
+      "tags": []
+    }
+  ]
+}
