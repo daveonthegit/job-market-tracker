@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T06:38:18.208Z",
+  "sources": [
+    {
+      "source": "greenhouse",
+      "fetched": 2898,
+      "matched": 32,
+      "new": 2
+    },
+    {
+      "source": "lever",
+      "fetched": 324,
+      "matched": 0,
+      "new": 0
+    },
+    {
+      "source": "remotive",
+      "fetched": 13,
+      "matched": 3,
+      "new": 0
+    },
+    {
+      "source": "arbeitnow",
+      "fetched": 900,
+      "matched": 0,
+      "new": 0
+    },
+    {
+      "source": "hn",
+      "fetched": 144,
+      "matched": 33,
+      "new": 0
+    }
+  ],
+  "postings": [
+    {
+      "id": "greenhouse:stripe:8477185",
+      "source": "greenhouse",
+      "company": "Stripe",
+      "title": "Staff Software Engineer, Core Infrastructure",
+      "location": "Seattle, San Francisco, New York",
+      "remote": false,
+      "url": "https://stripe.com/jobs/search?gh_jid=8477185",
+      "postedAt": "2026-12-11T18:02:22.000Z",
+      "tags": []
+    },
+    {
+      "id": "greenhouse:stripe:8474306",
+      "source": "greenhouse",
+      "company": "Stripe",
+      "title": "Staff Software Engineer, Terminal Developer Productivity",
+      "location": "San Francisco, Seattle",
+      "remote": false,
+      "url": "https://stripe.com/jobs/search?gh_jid=8474306",
+      "postedAt": "2026-12-11T19:32:15.000Z",
+      "tags": []
+    }
+  ]
+}

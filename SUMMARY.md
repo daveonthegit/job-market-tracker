@@ -1,27 +1,24 @@
 # Job market summary
 
-_Generated automatically from `data/` for **2026-12-11**. Do not edit by hand._
+_Generated automatically from `data/` for **2026-12-12**. Do not edit by hand._
 
-**7 new postings** today matched the search criteria in [`config/criteria.json`](config/criteria.json) and had not been seen on any earlier day.
+**2 new postings** today matched the search criteria in [`config/criteria.json`](config/criteria.json) and had not been seen on any earlier day.
 
 ## Sources today
 
 | Source | Fetched | Matched criteria | New |
 | --- | --- | --- | --- |
-| greenhouse | 2866 | 33 | 1 |
+| greenhouse | 2898 | 32 | 2 |
 | lever | 324 | 0 | 0 |
-| remotive | 14 | 5 | 0 |
-| arbeitnow | 900 | 4 | 4 |
-| hn | 142 | 33 | 2 |
+| remotive | 13 | 3 | 0 |
+| arbeitnow | 900 | 0 | 0 |
+| hn | 144 | 33 | 0 |
 
 ## Top companies today
 
 | Company | New postings |
 | --- | --- |
-| gitlab | 4 |
-| GitLab | 1 |
-| Multifactor | 1 |
-| Taskdesk | 1 |
+| Stripe | 2 |
 
 ## Top skills (last 30 days)
 
@@ -29,32 +26,32 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 
 | Skill | Postings |
 | --- | --- |
-| ai | 9 |
-| node | 6 |
-| react | 6 |
-| ml | 4 |
-| typescript | 4 |
-| next.js | 3 |
-| ruby | 3 |
-| .net | 2 |
-| angular | 2 |
-| aws | 2 |
-| azure | 2 |
-| c# | 2 |
-| gcp | 2 |
-| golang | 2 |
-| java | 2 |
+| ai | 8 |
+| node | 4 |
+| react | 4 |
+| ml | 3 |
+| next.js | 2 |
+| postgres | 2 |
+| ruby | 2 |
+| typescript | 2 |
+| .net | 1 |
+| angular | 1 |
+| aws | 1 |
+| azure | 1 |
+| c# | 1 |
+| gcp | 1 |
+| go | 1 |
 
 ## Top companies (last 30 days)
 
 | Company | New postings |
 | --- | --- |
-| Stripe | 11 |
+| Stripe | 13 |
 | Gusto, Inc. | 8 |
 | Robinhood | 8 |
 | gitlab | 7 |
 | Reddit | 6 |
-| Discord | 4 |
+| Discord | 3 |
 | GitLab | 3 |
 | Vercel | 3 |
 | Dropbox | 2 |
@@ -66,6 +63,7 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 
 | Date | New postings | Remote | Top skill |
 | --- | --- | --- | --- |
+| 2026-12-12 | 2 | 0% | — |
 | 2026-12-11 | 7 | 86% | ai |
 | 2026-12-10 | 8 | 38% | — |
 | 2026-12-09 | 6 | 67% | node |
@@ -95,4 +93,3 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 | 2026-11-15 | 2 | 50% | — |
 | 2026-11-14 | 2 | 100% | — |
 | 2026-11-13 | 7 | 43% | .net |
-| 2026-11-12 | 6 | 67% | node |
