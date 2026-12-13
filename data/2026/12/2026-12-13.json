@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T05:17:28.206Z",
+  "sources": [
+    {
+      "source": "greenhouse",
+      "fetched": 2894,
+      "matched": 32,
+      "new": 0
+    },
+    {
+      "source": "lever",
+      "fetched": 324,
+      "matched": 0,
+      "new": 0
+    },
+    {
+      "source": "remotive",
+      "fetched": 12,
+      "matched": 3,
+      "new": 0
+    },
+    {
+      "source": "arbeitnow",
+      "fetched": 900,
+      "matched": 3,
+      "new": 3
+    },
+    {
+      "source": "hn",
+      "fetched": 145,
+      "matched": 33,
+      "new": 0
+    }
+  ],
+  "postings": [
+    {
+      "id": "arbeitnow:remote-founding-product-engineer-ai-full-stack-322115",
+      "source": "arbeitnow",
+      "company": "Eleve Talent",
+      "title": "Founding Product Engineer, AI & Full-stack",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://www.arbeitnow.com/jobs/companies/eleve-talent/remote-founding-product-engineer-ai-full-stack-322115",
+      "postedAt": "2026-12-12T18:40:10.000Z",
+      "tags": [
+        "sonder health"
+      ]
+    },
+    {
+      "id": "arbeitnow:remote-senior-full-stack-engineer-295505",
+      "source": "arbeitnow",
+      "company": "Kraken",
+      "title": "Senior Full Stack Engineer",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/kraken/remote-senior-full-stack-engineer-295505",
+      "postedAt": "2026-12-13T00:40:12.000Z",
+      "tags": [
+        "tech development"
+      ]
+    },
+    {
+      "id": "arbeitnow:remote-senior-backend-engineer-gitlab-orbit-254458",
+      "source": "arbeitnow",
+      "company": "gitlab",
+      "title": "Senior Backend Engineer, GitLab Orbit",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-senior-backend-engineer-gitlab-orbit-254458",
+      "postedAt": "2026-12-12T15:55:28.000Z",
+      "tags": [
+        "data engineering"
+      ]
+    }
+  ]
+}

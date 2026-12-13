@@ -1,24 +1,26 @@
 # Job market summary
 
-_Generated automatically from `data/` for **2026-12-12**. Do not edit by hand._
+_Generated automatically from `data/` for **2026-12-13**. Do not edit by hand._
 
-**2 new postings** today matched the search criteria in [`config/criteria.json`](config/criteria.json) and had not been seen on any earlier day.
+**3 new postings** today matched the search criteria in [`config/criteria.json`](config/criteria.json) and had not been seen on any earlier day.
 
 ## Sources today
 
 | Source | Fetched | Matched criteria | New |
 | --- | --- | --- | --- |
-| greenhouse | 2898 | 32 | 2 |
+| greenhouse | 2894 | 32 | 0 |
 | lever | 324 | 0 | 0 |
-| remotive | 13 | 3 | 0 |
-| arbeitnow | 900 | 0 | 0 |
-| hn | 144 | 33 | 0 |
+| remotive | 12 | 3 | 0 |
+| arbeitnow | 900 | 3 | 3 |
+| hn | 145 | 33 | 0 |
 
 ## Top companies today
 
 | Company | New postings |
 | --- | --- |
-| Stripe | 2 |
+| Eleve Talent | 1 |
+| gitlab | 1 |
+| Kraken | 1 |
 
 ## Top skills (last 30 days)
 
@@ -27,29 +29,23 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 | Skill | Postings |
 | --- | --- |
 | ai | 8 |
-| node | 4 |
-| react | 4 |
-| ml | 3 |
-| next.js | 2 |
+| node | 3 |
+| react | 3 |
+| ml | 2 |
 | postgres | 2 |
-| ruby | 2 |
-| typescript | 2 |
-| .net | 1 |
-| angular | 1 |
-| aws | 1 |
-| azure | 1 |
-| c# | 1 |
-| gcp | 1 |
 | go | 1 |
+| next.js | 1 |
+| ruby | 1 |
+| typescript | 1 |
 
 ## Top companies (last 30 days)
 
 | Company | New postings |
 | --- | --- |
-| Stripe | 13 |
+| Stripe | 10 |
+| gitlab | 8 |
 | Gusto, Inc. | 8 |
-| Robinhood | 8 |
-| gitlab | 7 |
+| Robinhood | 7 |
 | Reddit | 6 |
 | Discord | 3 |
 | GitLab | 3 |
@@ -63,6 +59,7 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 
 | Date | New postings | Remote | Top skill |
 | --- | --- | --- | --- |
+| 2026-12-13 | 3 | 100% | ai |
 | 2026-12-12 | 2 | 0% | — |
 | 2026-12-11 | 7 | 86% | ai |
 | 2026-12-10 | 8 | 38% | — |
@@ -92,4 +89,3 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 | 2026-11-16 | 1 | 0% | — |
 | 2026-11-15 | 2 | 50% | — |
 | 2026-11-14 | 2 | 100% | — |
-| 2026-11-13 | 7 | 43% | .net |
