@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T10:54:26.316Z",
+  "sources": [
+    {
+      "source": "greenhouse",
+      "fetched": 2884,
+      "matched": 33,
+      "new": 2
+    },
+    {
+      "source": "lever",
+      "fetched": 323,
+      "matched": 1,
+      "new": 1
+    },
+    {
+      "source": "remotive",
+      "fetched": 11,
+      "matched": 3,
+      "new": 0
+    },
+    {
+      "source": "arbeitnow",
+      "fetched": 900,
+      "matched": 0,
+      "new": 0
+    },
+    {
+      "source": "hn",
+      "fetched": 146,
+      "matched": 33,
+      "new": 0
+    }
+  ],
+  "postings": [
+    {
+      "id": "greenhouse:robinhood:8477909",
+      "source": "greenhouse",
+      "company": "Robinhood",
+      "title": "Senior Software Engineer, Backend",
+      "location": "Menlo Park, CA; New York, NY",
+      "remote": false,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8477909?t=gh_src=&gh_jid=8477909",
+      "postedAt": "2026-12-15T01:01:34.000Z",
+      "tags": []
+    },
+    {
+      "id": "greenhouse:robinhood:8477890",
+      "source": "greenhouse",
+      "company": "Robinhood",
+      "title": "Software Engineer II, Backend",
+      "location": "Menlo Park, CA; New York, NY",
+      "remote": false,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8477890?t=gh_src=&gh_jid=8477890",
+      "postedAt": "2026-12-15T03:03:52.000Z",
+      "tags": []
+    },
+    {
+      "id": "lever:palantir:8ed92b23-7e85-4659-84fb-87229d35632c",
+      "source": "lever",
+      "company": "Palantir",
+      "title": "Full Stack Software Engineer - Sovereign AI Platform",
+      "location": "New York, NY",
+      "remote": false,
+      "url": "https://jobs.lever.co/palantir/8ed92b23-7e85-4659-84fb-87229d35632c",
+      "postedAt": "2026-12-14T23:59:45.134Z",
+      "tags": [
+        "dev"
+      ]
+    }
+  ]
+}
