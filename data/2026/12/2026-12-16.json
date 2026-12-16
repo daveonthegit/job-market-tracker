@@ -1,39 +1,50 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T06:41:17.460Z",
+  "generatedAt": "2026-12-16T21:51:20.516Z",
   "sources": [
     {
       "source": "greenhouse",
-      "fetched": 2903,
+      "fetched": 2928,
       "matched": 36,
-      "new": 3
+      "new": 7
     },
     {
       "source": "lever",
-      "fetched": 326,
+      "fetched": 328,
       "matched": 1,
       "new": 0
     },
     {
       "source": "remotive",
-      "fetched": 11,
-      "matched": 3,
+      "fetched": 12,
+      "matched": 4,
       "new": 0
     },
     {
       "source": "arbeitnow",
       "fetched": 900,
-      "matched": 0,
-      "new": 0
+      "matched": 1,
+      "new": 1
     },
     {
       "source": "hn",
-      "fetched": 148,
-      "matched": 35,
-      "new": 2
+      "fetched": 151,
+      "matched": 37,
+      "new": 4
     }
   ],
   "postings": [
+    {
+      "id": "greenhouse:vercel:6288853004",
+      "source": "greenhouse",
+      "company": "Vercel",
+      "title": "Software Engineer, Full-Stack",
+      "location": "Hybrid - San Francisco, New York City",
+      "remote": false,
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/6288853004",
+      "postedAt": "2026-12-16T17:00:59.000Z",
+      "tags": []
+    },
     {
       "id": "greenhouse:reddit:8263445",
       "source": "greenhouse",
@@ -57,6 +68,39 @@
       "tags": []
     },
     {
+      "id": "greenhouse:robinhood:8476413",
+      "source": "greenhouse",
+      "company": "Robinhood",
+      "title": "Senior Software Engineer Web, Crypto Transfers",
+      "location": "Menlo Park, CA; New York, NY",
+      "remote": false,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8476413?t=gh_src=&gh_jid=8476413",
+      "postedAt": "2026-12-16T18:13:51.000Z",
+      "tags": []
+    },
+    {
+      "id": "greenhouse:robinhood:8477099",
+      "source": "greenhouse",
+      "company": "Robinhood",
+      "title": "Software Engineer",
+      "location": "New York, NY",
+      "remote": false,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8477099?t=gh_src=&gh_jid=8477099",
+      "postedAt": "2026-12-14T20:05:15.000Z",
+      "tags": []
+    },
+    {
+      "id": "greenhouse:robinhood:8476404",
+      "source": "greenhouse",
+      "company": "Robinhood",
+      "title": "Staff Software Engineer Web, Crypto Transfers",
+      "location": "Menlo Park, CA; New York, NY",
+      "remote": false,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8476404?t=gh_src=&gh_jid=8476404",
+      "postedAt": "2026-12-16T18:24:20.000Z",
+      "tags": []
+    },
+    {
       "id": "greenhouse:gusto:8417534",
       "source": "greenhouse",
       "company": "Gusto, Inc.",
@@ -66,6 +110,19 @@
       "url": "https://job-boards.greenhouse.io/gusto/jobs/8417534",
       "postedAt": "2026-12-15T23:36:37.000Z",
       "tags": []
+    },
+    {
+      "id": "arbeitnow:remote-senior-product-engineer-240577",
+      "source": "arbeitnow",
+      "company": "prolific",
+      "title": "Senior Product Engineer",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/prolific/remote-senior-product-engineer-240577",
+      "postedAt": "2026-12-16T06:55:28.000Z",
+      "tags": [
+        "engineering"
+      ]
     },
     {
       "id": "hn:50904562",
@@ -87,6 +144,28 @@
       "remote": true,
       "url": "https://news.ycombinator.com/item?id=50905278",
       "postedAt": "2026-12-15T14:24:12.000Z",
+      "tags": []
+    },
+    {
+      "id": "hn:50916734",
+      "source": "hn",
+      "company": "Osean Labs K.K.",
+      "title": "Software Engineer",
+      "location": "REMOTE (US)",
+      "remote": true,
+      "url": "https://news.ycombinator.com/item?id=50916734",
+      "postedAt": "2026-12-16T08:54:22.000Z",
+      "tags": []
+    },
+    {
+      "id": "hn:50922007",
+      "source": "hn",
+      "company": "Exponent",
+      "title": "Senior Software Engineer, Software Engineer",
+      "location": "New York City (Flatiron) / HYBRID",
+      "remote": false,
+      "url": "https://news.ycombinator.com/item?id=50922007",
+      "postedAt": "2026-12-16T16:37:54.000Z",
       "tags": []
     }
   ]

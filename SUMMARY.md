@@ -2,27 +2,32 @@
 
 _Generated automatically from `data/` for **2026-12-16**. Do not edit by hand._
 
-**5 new postings** today matched the search criteria in [`config/criteria.json`](config/criteria.json) and had not been seen on any earlier day.
+**12 new postings** today matched the search criteria in [`config/criteria.json`](config/criteria.json) and had not been seen on any earlier day.
 
 ## Sources today
 
 | Source | Fetched | Matched criteria | New |
 | --- | --- | --- | --- |
-| greenhouse | 2903 | 36 | 3 |
-| lever | 326 | 1 | 0 |
-| remotive | 11 | 3 | 0 |
-| arbeitnow | 900 | 0 | 0 |
-| hn | 148 | 35 | 2 |
+| greenhouse | 2928 | 36 | 7 |
+| lever | 328 | 1 | 0 |
+| remotive | 12 | 4 | 0 |
+| arbeitnow | 900 | 1 | 1 |
+| hn | 151 | 37 | 4 |
 
 ## Top companies today
 
 | Company | New postings |
 | --- | --- |
+| Robinhood | 3 |
 | Affiliate Group | 1 |
 | Dropbox | 1 |
+| Exponent | 1 |
 | Gusto, Inc. | 1 |
+| Osean Labs K.K. | 1 |
+| prolific | 1 |
 | Reddit | 1 |
 | Starloom AI | 1 |
+| Vercel | 1 |
 
 ## Top skills (last 30 days)
 
@@ -44,15 +49,15 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 
 | Company | New postings |
 | --- | --- |
+| Robinhood | 11 |
 | Stripe | 10 |
 | Gusto, Inc. | 9 |
 | gitlab | 8 |
-| Robinhood | 8 |
 | Reddit | 7 |
+| Vercel | 4 |
 | Discord | 3 |
 | Dropbox | 3 |
 | GitLab | 3 |
-| Vercel | 3 |
 | Ideasoft | 2 |
 
 ## 30-day trend
@@ -61,7 +66,7 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 
 | Date | New postings | Remote | Top skill |
 | --- | --- | --- | --- |
-| 2026-12-16 | 5 | 80% | ai |
+| 2026-12-16 | 12 | 50% | ai |
 | 2026-12-15 | 3 | 0% | ai |
 | 2026-12-14 | 0 | — | — |
 | 2026-12-13 | 3 | 100% | ai |
