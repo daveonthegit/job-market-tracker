@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T06:41:17.460Z",
+  "sources": [
+    {
+      "source": "greenhouse",
+      "fetched": 2903,
+      "matched": 36,
+      "new": 3
+    },
+    {
+      "source": "lever",
+      "fetched": 326,
+      "matched": 1,
+      "new": 0
+    },
+    {
+      "source": "remotive",
+      "fetched": 11,
+      "matched": 3,
+      "new": 0
+    },
+    {
+      "source": "arbeitnow",
+      "fetched": 900,
+      "matched": 0,
+      "new": 0
+    },
+    {
+      "source": "hn",
+      "fetched": 148,
+      "matched": 35,
+      "new": 2
+    }
+  ],
+  "postings": [
+    {
+      "id": "greenhouse:reddit:8263445",
+      "source": "greenhouse",
+      "company": "Reddit",
+      "title": "Backend Engineer III, User Safety",
+      "location": "Remote - United States",
+      "remote": true,
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8263445",
+      "postedAt": "2026-12-16T01:43:18.000Z",
+      "tags": []
+    },
+    {
+      "id": "greenhouse:dropbox:8415561",
+      "source": "greenhouse",
+      "company": "Dropbox",
+      "title": "Backend Product Software Engineer, Product Trust",
+      "location": "Remote - US: Select locations",
+      "remote": true,
+      "url": "https://jobs.dropbox.com/listing/8415561?gh_jid=8415561",
+      "postedAt": "2026-12-15T14:52:16.000Z",
+      "tags": []
+    },
+    {
+      "id": "greenhouse:gusto:8417534",
+      "source": "greenhouse",
+      "company": "Gusto, Inc.",
+      "title": "Senior Software Engineer, AI Security (Enterprise Security)",
+      "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+      "remote": false,
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8417534",
+      "postedAt": "2026-12-15T23:36:37.000Z",
+      "tags": []
+    },
+    {
+      "id": "hn:50904562",
+      "source": "hn",
+      "company": "Affiliate Group",
+      "title": "Software Engineer & Data Analyst",
+      "location": "REMOTE (US & Canada)",
+      "remote": true,
+      "url": "https://news.ycombinator.com/item?id=50904562",
+      "postedAt": "2026-12-15T13:29:09.000Z",
+      "tags": []
+    },
+    {
+      "id": "hn:50905278",
+      "source": "hn",
+      "company": "Starloom AI",
+      "title": "Founding Backend Engineer (Go), Founding AI Engineer",
+      "location": "REMOTE (worldwide)",
+      "remote": true,
+      "url": "https://news.ycombinator.com/item?id=50905278",
+      "postedAt": "2026-12-15T14:24:12.000Z",
+      "tags": []
+    }
+  ]
+}

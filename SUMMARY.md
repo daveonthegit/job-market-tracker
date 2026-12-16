@@ -1,25 +1,28 @@
 # Job market summary
 
-_Generated automatically from `data/` for **2026-12-15**. Do not edit by hand._
+_Generated automatically from `data/` for **2026-12-16**. Do not edit by hand._
 
-**3 new postings** today matched the search criteria in [`config/criteria.json`](config/criteria.json) and had not been seen on any earlier day.
+**5 new postings** today matched the search criteria in [`config/criteria.json`](config/criteria.json) and had not been seen on any earlier day.
 
 ## Sources today
 
 | Source | Fetched | Matched criteria | New |
 | --- | --- | --- | --- |
-| greenhouse | 2884 | 33 | 2 |
-| lever | 323 | 1 | 1 |
+| greenhouse | 2903 | 36 | 3 |
+| lever | 326 | 1 | 0 |
 | remotive | 11 | 3 | 0 |
 | arbeitnow | 900 | 0 | 0 |
-| hn | 146 | 33 | 0 |
+| hn | 148 | 35 | 2 |
 
 ## Top companies today
 
 | Company | New postings |
 | --- | --- |
-| Robinhood | 2 |
-| Palantir | 1 |
+| Affiliate Group | 1 |
+| Dropbox | 1 |
+| Gusto, Inc. | 1 |
+| Reddit | 1 |
+| Starloom AI | 1 |
 
 ## Top skills (last 30 days)
 
@@ -27,12 +30,12 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 
 | Skill | Postings |
 | --- | --- |
-| ai | 9 |
+| ai | 11 |
 | node | 3 |
 | react | 3 |
+| go | 2 |
 | ml | 2 |
 | postgres | 2 |
-| go | 1 |
 | next.js | 1 |
 | ruby | 1 |
 | typescript | 1 |
@@ -42,14 +45,14 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 | Company | New postings |
 | --- | --- |
 | Stripe | 10 |
-| Robinhood | 9 |
+| Gusto, Inc. | 9 |
 | gitlab | 8 |
-| Gusto, Inc. | 8 |
-| Reddit | 6 |
+| Robinhood | 8 |
+| Reddit | 7 |
 | Discord | 3 |
+| Dropbox | 3 |
 | GitLab | 3 |
 | Vercel | 3 |
-| Dropbox | 2 |
 | Ideasoft | 2 |
 
 ## 30-day trend
@@ -58,6 +61,7 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 
 | Date | New postings | Remote | Top skill |
 | --- | --- | --- | --- |
+| 2026-12-16 | 5 | 80% | ai |
 | 2026-12-15 | 3 | 0% | ai |
 | 2026-12-14 | 0 | — | — |
 | 2026-12-13 | 3 | 100% | ai |
@@ -87,4 +91,3 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 | 2026-11-19 | 5 | 40% | ml |
 | 2026-11-18 | 3 | 67% | — |
 | 2026-11-17 | 2 | 50% | — |
-| 2026-11-16 | 1 | 0% | — |
