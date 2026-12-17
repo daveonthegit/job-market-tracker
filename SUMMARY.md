@@ -1,33 +1,25 @@
 # Job market summary
 
-_Generated automatically from `data/` for **2026-12-16**. Do not edit by hand._
+_Generated automatically from `data/` for **2026-12-17**. Do not edit by hand._
 
-**12 new postings** today matched the search criteria in [`config/criteria.json`](config/criteria.json) and had not been seen on any earlier day.
+**2 new postings** today matched the search criteria in [`config/criteria.json`](config/criteria.json) and had not been seen on any earlier day.
 
 ## Sources today
 
 | Source | Fetched | Matched criteria | New |
 | --- | --- | --- | --- |
-| greenhouse | 2928 | 36 | 7 |
-| lever | 328 | 1 | 0 |
+| greenhouse | 2934 | 35 | 1 |
+| lever | 329 | 2 | 1 |
 | remotive | 12 | 4 | 0 |
-| arbeitnow | 900 | 1 | 1 |
-| hn | 151 | 37 | 4 |
+| arbeitnow | 900 | 0 | 0 |
+| hn | 151 | 36 | 0 |
 
 ## Top companies today
 
 | Company | New postings |
 | --- | --- |
-| Robinhood | 3 |
-| Affiliate Group | 1 |
-| Dropbox | 1 |
-| Exponent | 1 |
-| Gusto, Inc. | 1 |
-| Osean Labs K.K. | 1 |
-| prolific | 1 |
-| Reddit | 1 |
-| Starloom AI | 1 |
-| Vercel | 1 |
+| Palantir | 1 |
+| Robinhood | 1 |
 
 ## Top skills (last 30 days)
 
@@ -49,10 +41,10 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 
 | Company | New postings |
 | --- | --- |
-| Robinhood | 11 |
+| Robinhood | 12 |
 | Stripe | 10 |
-| Gusto, Inc. | 9 |
 | gitlab | 8 |
+| Gusto, Inc. | 8 |
 | Reddit | 7 |
 | Vercel | 4 |
 | Discord | 3 |
@@ -66,6 +58,7 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 
 | Date | New postings | Remote | Top skill |
 | --- | --- | --- | --- |
+| 2026-12-17 | 2 | 0% | — |
 | 2026-12-16 | 12 | 50% | ai |
 | 2026-12-15 | 3 | 0% | ai |
 | 2026-12-14 | 0 | — | — |
@@ -95,4 +88,3 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 | 2026-11-20 | 0 | — | — |
 | 2026-11-19 | 5 | 40% | ml |
 | 2026-11-18 | 3 | 67% | — |
-| 2026-11-17 | 2 | 50% | — |

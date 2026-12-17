@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T18:31:49.111Z",
+  "sources": [
+    {
+      "source": "greenhouse",
+      "fetched": 2934,
+      "matched": 35,
+      "new": 1
+    },
+    {
+      "source": "lever",
+      "fetched": 329,
+      "matched": 2,
+      "new": 1
+    },
+    {
+      "source": "remotive",
+      "fetched": 12,
+      "matched": 4,
+      "new": 0
+    },
+    {
+      "source": "arbeitnow",
+      "fetched": 900,
+      "matched": 0,
+      "new": 0
+    },
+    {
+      "source": "hn",
+      "fetched": 151,
+      "matched": 36,
+      "new": 0
+    }
+  ],
+  "postings": [
+    {
+      "id": "greenhouse:robinhood:8488643",
+      "source": "greenhouse",
+      "company": "Robinhood",
+      "title": "Senior Software Engineer, Agentic Trading.",
+      "location": "Menlo Park, CA; New York, NY",
+      "remote": false,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8488643?t=gh_src=&gh_jid=8488643",
+      "postedAt": "2026-12-16T17:51:59.000Z",
+      "tags": []
+    },
+    {
+      "id": "lever:palantir:3fad64c5-8560-483b-a73e-c34dec2fda7b",
+      "source": "lever",
+      "company": "Palantir",
+      "title": "Software Engineer - Connectivity Platform and Product",
+      "location": "New York, NY",
+      "remote": false,
+      "url": "https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b",
+      "postedAt": "2026-12-17T14:31:53.277Z",
+      "tags": [
+        "dev"
+      ]
+    }
+  ]
+}
