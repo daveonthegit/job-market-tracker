@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T18:13:36.525Z",
+  "sources": [
+    {
+      "source": "greenhouse",
+      "fetched": 2922,
+      "matched": 34,
+      "new": 3
+    },
+    {
+      "source": "lever",
+      "fetched": 329,
+      "matched": 2,
+      "new": 0
+    },
+    {
+      "source": "remotive",
+      "fetched": 13,
+      "matched": 4,
+      "new": 0
+    },
+    {
+      "source": "arbeitnow",
+      "fetched": 900,
+      "matched": 4,
+      "new": 3
+    },
+    {
+      "source": "hn",
+      "fetched": 150,
+      "matched": 36,
+      "new": 0
+    }
+  ],
+  "postings": [
+    {
+      "id": "greenhouse:stripe:8501360",
+      "source": "greenhouse",
+      "company": "Stripe",
+      "title": "Staff Software Engineer, Transactional Databases",
+      "location": "Seattle",
+      "remote": false,
+      "url": "https://stripe.com/jobs/search?gh_jid=8501360",
+      "postedAt": "2026-12-18T17:50:50.000Z",
+      "tags": []
+    },
+    {
+      "id": "greenhouse:gitlab:8973357002",
+      "source": "greenhouse",
+      "company": "GitLab",
+      "title": "Intermediate Backend Engineer (Python), AI Platform: Evaluations",
+      "location": "Remote, Canada; Remote, United States",
+      "remote": true,
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973357002",
+      "postedAt": "2026-12-18T12:09:16.000Z",
+      "tags": []
+    },
+    {
+      "id": "greenhouse:gitlab:8980011002",
+      "source": "greenhouse",
+      "company": "GitLab",
+      "title": "Staff Backend Engineer (Python), AI Platform: Evaluations",
+      "location": "Remote, Canada; Remote, United States",
+      "remote": true,
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8980011002",
+      "postedAt": "2026-12-18T14:14:33.000Z",
+      "tags": []
+    },
+    {
+      "id": "arbeitnow:remote-senior-backend-engineer-python-ai-platform-ai-model-services-334642",
+      "source": "arbeitnow",
+      "company": "gitlab",
+      "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-senior-backend-engineer-python-ai-platform-ai-model-services-334642",
+      "postedAt": "2026-12-18T06:55:31.000Z",
+      "tags": [
+        "ai engineering"
+      ]
+    },
+    {
+      "id": "arbeitnow:remote-senior-product-engineer-ii-43989",
+      "source": "arbeitnow",
+      "company": "prolific",
+      "title": "Senior Product Engineer II",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/prolific/remote-senior-product-engineer-ii-43989",
+      "postedAt": "2026-12-18T06:55:22.000Z",
+      "tags": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "arbeitnow:remote-ai-product-engineer-85443",
+      "source": "arbeitnow",
+      "company": "Finary",
+      "title": "AI Product Engineer",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://www.arbeitnow.fr/jobs/companies/finary/remote-ai-product-engineer-85443",
+      "postedAt": "2026-12-17T21:40:22.000Z",
+      "tags": [
+        "operations"
+      ]
+    }
+  ]
+}
