@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T17:44:04.397Z",
+  "sources": [
+    {
+      "source": "greenhouse",
+      "fetched": 2905,
+      "matched": 34,
+      "new": 2
+    },
+    {
+      "source": "lever",
+      "fetched": 330,
+      "matched": 2,
+      "new": 0
+    },
+    {
+      "source": "remotive",
+      "fetched": 13,
+      "matched": 4,
+      "new": 0
+    },
+    {
+      "source": "arbeitnow",
+      "fetched": 900,
+      "matched": 1,
+      "new": 1
+    },
+    {
+      "source": "hn",
+      "fetched": 148,
+      "matched": 36,
+      "new": 0
+    }
+  ],
+  "postings": [
+    {
+      "id": "greenhouse:datadog:8501791",
+      "source": "greenhouse",
+      "company": "Datadog",
+      "title": "Staff Software Engineer - Infrastructure Experiences",
+      "location": "New York, New York, USA",
+      "remote": false,
+      "url": "https://careers.datadoghq.com/detail/8501791/?gh_jid=8501791",
+      "postedAt": "2026-12-18T20:12:33.000Z",
+      "tags": []
+    },
+    {
+      "id": "greenhouse:gusto:8417572",
+      "source": "greenhouse",
+      "company": "Gusto, Inc.",
+      "title": "Staff Software Engineer, Gustie Assist",
+      "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, ON - Hybrid",
+      "remote": false,
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8417572",
+      "postedAt": "2026-12-18T22:06:07.000Z",
+      "tags": []
+    },
+    {
+      "id": "arbeitnow:remote-qa-automation-engineer-backend-330912",
+      "source": "arbeitnow",
+      "company": "Ideasoft",
+      "title": "QA Automation Engineer (Backend)",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://www.arbeitnow.com/jobs/companies/ideasoft/remote-qa-automation-engineer-backend-330912",
+      "postedAt": "2026-12-19T00:40:13.000Z",
+      "tags": [
+        "dedicated engineering teams"
+      ]
+    }
+  ]
+}
