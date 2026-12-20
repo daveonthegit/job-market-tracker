@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T17:51:53.733Z",
+  "sources": [
+    {
+      "source": "greenhouse",
+      "fetched": 2903,
+      "matched": 31,
+      "new": 0
+    },
+    {
+      "source": "lever",
+      "fetched": 330,
+      "matched": 2,
+      "new": 0
+    },
+    {
+      "source": "remotive",
+      "fetched": 14,
+      "matched": 5,
+      "new": 1
+    },
+    {
+      "source": "arbeitnow",
+      "fetched": 900,
+      "matched": 3,
+      "new": 0
+    },
+    {
+      "source": "hn",
+      "fetched": 148,
+      "matched": 36,
+      "new": 0
+    }
+  ],
+  "postings": [
+    {
+      "id": "remotive:2091138",
+      "source": "remotive",
+      "company": "Lemon.io",
+      "title": "Senior React Full-stack Developer",
+      "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
+      "remote": true,
+      "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+      "postedAt": "2026-12-18T17:17:18.000Z",
+      "tags": [
+        ".net",
+        "android",
+        "aws",
+        "c++",
+        "fullstack",
+        "golang",
+        "ios",
+        "java",
+        "magento",
+        "node.js",
+        "php",
+        "python",
+        "react",
+        "react js",
+        "ruby/rails",
+        "scala",
+        "security",
+        "shopify",
+        "ui/ux",
+        "wordpress",
+        "blockchain",
+        "ai/ml",
+        "automation",
+        "project management",
+        "react native",
+        "rust",
+        "product management",
+        "electron",
+        "solidity",
+        "typescript",
+        "angular",
+        "site reliability",
+        "infrastructure security",
+        "next.js",
+        "infrastructure"
+      ]
+    }
+  ]
+}

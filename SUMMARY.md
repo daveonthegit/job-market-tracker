@@ -1,26 +1,24 @@
 # Job market summary
 
-_Generated automatically from `data/` for **2026-12-19**. Do not edit by hand._
+_Generated automatically from `data/` for **2026-12-20**. Do not edit by hand._
 
-**3 new postings** today matched the search criteria in [`config/criteria.json`](config/criteria.json) and had not been seen on any earlier day.
+**1 new postings** today matched the search criteria in [`config/criteria.json`](config/criteria.json) and had not been seen on any earlier day.
 
 ## Sources today
 
 | Source | Fetched | Matched criteria | New |
 | --- | --- | --- | --- |
-| greenhouse | 2905 | 34 | 2 |
+| greenhouse | 2903 | 31 | 0 |
 | lever | 330 | 2 | 0 |
-| remotive | 13 | 4 | 0 |
-| arbeitnow | 900 | 1 | 1 |
+| remotive | 14 | 5 | 1 |
+| arbeitnow | 900 | 3 | 0 |
 | hn | 148 | 36 | 0 |
 
 ## Top companies today
 
 | Company | New postings |
 | --- | --- |
-| Datadog | 1 |
-| Gusto, Inc. | 1 |
-| Ideasoft | 1 |
+| Lemon.io | 1 |
 
 ## Top skills (last 30 days)
 
@@ -28,16 +26,21 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 
 | Skill | Postings |
 | --- | --- |
-| ai | 15 |
-| node | 3 |
-| python | 3 |
-| react | 3 |
+| ai | 16 |
+| node | 4 |
+| python | 4 |
+| react | 4 |
 | go | 2 |
+| ml | 2 |
+| next.js | 2 |
 | postgres | 2 |
-| ml | 1 |
-| next.js | 1 |
-| ruby | 1 |
-| typescript | 1 |
+| ruby | 2 |
+| typescript | 2 |
+| .net | 1 |
+| angular | 1 |
+| aws | 1 |
+| golang | 1 |
+| java | 1 |
 
 ## Top companies (last 30 days)
 
@@ -60,6 +63,7 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 
 | Date | New postings | Remote | Top skill |
 | --- | --- | --- | --- |
+| 2026-12-20 | 1 | 100% | .net |
 | 2026-12-19 | 3 | 33% | — |
 | 2026-12-18 | 6 | 83% | ai |
 | 2026-12-17 | 2 | 0% | — |
@@ -89,4 +93,3 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 | 2026-11-23 | — | — | — |
 | 2026-11-22 | 0 | — | — |
 | 2026-11-21 | 1 | 100% | ruby |
-| 2026-11-20 | 0 | — | — |
