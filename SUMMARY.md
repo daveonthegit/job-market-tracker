@@ -1,6 +1,6 @@
 # Job market summary
 
-_Generated automatically from `data/` for **2026-12-21**. Do not edit by hand._
+_Generated automatically from `data/` for **2026-12-22**. Do not edit by hand._
 
 **0 new postings** today matched the search criteria in [`config/criteria.json`](config/criteria.json) and had not been seen on any earlier day.
 
@@ -8,8 +8,8 @@ _Generated automatically from `data/` for **2026-12-21**. Do not edit by hand._
 
 | Source | Fetched | Matched criteria | New |
 | --- | --- | --- | --- |
-| greenhouse | 2894 | 31 | 0 |
-| lever | 331 | 2 | 0 |
+| greenhouse | 2897 | 31 | 0 |
+| lever | 329 | 2 | 0 |
 | remotive | 13 | 5 | 0 |
 | arbeitnow | 900 | 0 | 0 |
 | hn | 147 | 36 | 0 |
@@ -61,6 +61,7 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 
 | Date | New postings | Remote | Top skill |
 | --- | --- | --- | --- |
+| 2026-12-22 | 0 | — | — |
 | 2026-12-21 | 0 | — | — |
 | 2026-12-20 | 1 | 100% | .net |
 | 2026-12-19 | 3 | 33% | — |
@@ -90,4 +91,3 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 | 2026-11-25 | 6 | 33% | — |
 | 2026-11-24 | 12 | 33% | ai |
 | 2026-11-23 | — | — | — |
-| 2026-11-22 | 0 | — | — |
