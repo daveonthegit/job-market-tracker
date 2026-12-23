@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T19:39:28.716Z",
+  "sources": [
+    {
+      "source": "greenhouse",
+      "fetched": 2874,
+      "matched": 33,
+      "new": 2
+    },
+    {
+      "source": "lever",
+      "fetched": 329,
+      "matched": 2,
+      "new": 0
+    },
+    {
+      "source": "remotive",
+      "fetched": 12,
+      "matched": 5,
+      "new": 0
+    },
+    {
+      "source": "arbeitnow",
+      "fetched": 900,
+      "matched": 0,
+      "new": 0
+    },
+    {
+      "source": "hn",
+      "fetched": 146,
+      "matched": 36,
+      "new": 0
+    }
+  ],
+  "postings": [
+    {
+      "id": "greenhouse:stripe:8470904",
+      "source": "greenhouse",
+      "company": "Stripe",
+      "title": "Staff Software Engineer, Network Primitives",
+      "location": "New York, NY",
+      "remote": false,
+      "url": "https://stripe.com/jobs/search?gh_jid=8470904",
+      "postedAt": "2026-12-23T16:44:32.000Z",
+      "tags": []
+    },
+    {
+      "id": "greenhouse:gusto:8485433",
+      "source": "greenhouse",
+      "company": "Gusto, Inc.",
+      "title": "Principal Software Engineer, Benefits",
+      "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+      "remote": false,
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8485433",
+      "postedAt": "2026-12-22T21:08:26.000Z",
+      "tags": []
+    }
+  ]
+}
