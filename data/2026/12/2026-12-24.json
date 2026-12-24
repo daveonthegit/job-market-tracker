@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T19:36:24.873Z",
+  "sources": [
+    {
+      "source": "greenhouse",
+      "fetched": 2884,
+      "matched": 34,
+      "new": 1
+    },
+    {
+      "source": "lever",
+      "fetched": 329,
+      "matched": 2,
+      "new": 0
+    },
+    {
+      "source": "remotive",
+      "fetched": 12,
+      "matched": 5,
+      "new": 0
+    },
+    {
+      "source": "arbeitnow",
+      "fetched": 900,
+      "matched": 2,
+      "new": 1
+    },
+    {
+      "source": "hn",
+      "fetched": 146,
+      "matched": 36,
+      "new": 0
+    }
+  ],
+  "postings": [
+    {
+      "id": "greenhouse:robinhood:8507819",
+      "source": "greenhouse",
+      "company": "Robinhood",
+      "title": "Senior Software Engineer, Agentic Apps",
+      "location": "Menlo Park, CA; New York, NY",
+      "remote": false,
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8507819?t=gh_src=&gh_jid=8507819",
+      "postedAt": "2026-12-23T20:31:16.000Z",
+      "tags": []
+    },
+    {
+      "id": "arbeitnow:remote-staff-backend-engineer-go-async-137904",
+      "source": "arbeitnow",
+      "company": "gitlab",
+      "title": "Staff Backend Engineer (Go), Async",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-staff-backend-engineer-go-async-137904",
+      "postedAt": "2026-12-24T00:55:26.000Z",
+      "tags": [
+        "architecture engineering"
+      ]
+    }
+  ]
+}
