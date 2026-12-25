@@ -1,16 +1,16 @@
 # Job market summary
 
-_Generated automatically from `data/` for **2026-12-24**. Do not edit by hand._
+_Generated automatically from `data/` for **2026-12-25**. Do not edit by hand._
 
-**2 new postings** today matched the search criteria in [`config/criteria.json`](config/criteria.json) and had not been seen on any earlier day.
+**1 new postings** today matched the search criteria in [`config/criteria.json`](config/criteria.json) and had not been seen on any earlier day.
 
 ## Sources today
 
 | Source | Fetched | Matched criteria | New |
 | --- | --- | --- | --- |
-| greenhouse | 2884 | 34 | 1 |
+| greenhouse | 2879 | 31 | 0 |
 | lever | 329 | 2 | 0 |
-| remotive | 12 | 5 | 0 |
+| remotive | 12 | 4 | 0 |
 | arbeitnow | 900 | 2 | 1 |
 | hn | 146 | 36 | 0 |
 
@@ -18,8 +18,7 @@ _Generated automatically from `data/` for **2026-12-24**. Do not edit by hand._
 
 | Company | New postings |
 | --- | --- |
-| gitlab | 1 |
-| Robinhood | 1 |
+| LangChain | 1 |
 
 ## Top skills (last 30 days)
 
@@ -47,12 +46,12 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 
 | Company | New postings |
 | --- | --- |
-| Robinhood | 10 |
 | gitlab | 9 |
-| Stripe | 9 |
+| Robinhood | 9 |
+| Stripe | 8 |
 | Gusto, Inc. | 6 |
-| Reddit | 6 |
 | GitLab | 5 |
+| Reddit | 5 |
 | Dropbox | 3 |
 | Ideasoft | 3 |
 | Lithic | 2 |
@@ -64,6 +63,7 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 
 | Date | New postings | Remote | Top skill |
 | --- | --- | --- | --- |
+| 2026-12-25 | 1 | 100% | — |
 | 2026-12-24 | 2 | 50% | go |
 | 2026-12-23 | 2 | 0% | — |
 | 2026-12-22 | 0 | — | — |
@@ -93,4 +93,3 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 | 2026-11-28 | 0 | — | — |
 | 2026-11-27 | 3 | 0% | — |
 | 2026-11-26 | 1 | 100% | — |
-| 2026-11-25 | 6 | 33% | — |
