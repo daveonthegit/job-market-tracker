@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T18:31:49.622Z",
+  "sources": [
+    {
+      "source": "greenhouse",
+      "fetched": 2878,
+      "matched": 28,
+      "new": 0
+    },
+    {
+      "source": "lever",
+      "fetched": 329,
+      "matched": 2,
+      "new": 0
+    },
+    {
+      "source": "remotive",
+      "fetched": 11,
+      "matched": 4,
+      "new": 0
+    },
+    {
+      "source": "arbeitnow",
+      "fetched": 900,
+      "matched": 1,
+      "new": 1
+    },
+    {
+      "source": "hn",
+      "fetched": 146,
+      "matched": 36,
+      "new": 0
+    }
+  ],
+  "postings": [
+    {
+      "id": "arbeitnow:remote-software-engineer-operations-research-212898",
+      "source": "arbeitnow",
+      "company": "Circuithub",
+      "title": "Software Engineer, Operations Research",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-operations-research-212898",
+      "postedAt": "2026-12-26T21:40:12.000Z",
+      "tags": [
+        "software engineering"
+      ]
+    }
+  ]
+}
