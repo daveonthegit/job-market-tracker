@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T23:26:49.802Z",
+  "sources": [
+    {
+      "source": "greenhouse",
+      "fetched": 2862,
+      "matched": 28,
+      "new": 0
+    },
+    {
+      "source": "lever",
+      "fetched": 329,
+      "matched": 2,
+      "new": 0
+    },
+    {
+      "source": "remotive",
+      "fetched": 10,
+      "matched": 3,
+      "new": 0
+    },
+    {
+      "source": "arbeitnow",
+      "fetched": 900,
+      "matched": 5,
+      "new": 1
+    },
+    {
+      "source": "hn",
+      "fetched": 146,
+      "matched": 36,
+      "new": 0
+    }
+  ],
+  "postings": [
+    {
+      "id": "arbeitnow:remote-senior-software-engineer-database-query-performance-smithdb-261772",
+      "source": "arbeitnow",
+      "company": "LangChain",
+      "title": "Senior Software Engineer,  Database Query Performance (SmithDB)",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/langchain/remote-senior-software-engineer-database-query-performance-smithdb-261772",
+      "postedAt": "2026-12-28T21:40:14.000Z",
+      "tags": [
+        "engineering"
+      ]
+    }
+  ]
+}
