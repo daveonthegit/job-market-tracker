@@ -1,6 +1,6 @@
 # Job market summary
 
-_Generated automatically from `data/` for **2026-12-28**. Do not edit by hand._
+_Generated automatically from `data/` for **2026-12-29**. Do not edit by hand._
 
 **1 new postings** today matched the search criteria in [`config/criteria.json`](config/criteria.json) and had not been seen on any earlier day.
 
@@ -8,17 +8,17 @@ _Generated automatically from `data/` for **2026-12-28**. Do not edit by hand._
 
 | Source | Fetched | Matched criteria | New |
 | --- | --- | --- | --- |
-| greenhouse | 2862 | 28 | 0 |
+| greenhouse | 2864 | 29 | 1 |
 | lever | 329 | 2 | 0 |
 | remotive | 10 | 3 | 0 |
-| arbeitnow | 900 | 5 | 1 |
+| arbeitnow | 900 | 4 | 0 |
 | hn | 146 | 36 | 0 |
 
 ## Top companies today
 
 | Company | New postings |
 | --- | --- |
-| LangChain | 1 |
+| Gusto, Inc. | 1 |
 
 ## Top skills (last 30 days)
 
@@ -46,9 +46,9 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 
 | Company | New postings |
 | --- | --- |
-| gitlab | 9 |
 | Robinhood | 9 |
-| Gusto, Inc. | 6 |
+| gitlab | 8 |
+| Gusto, Inc. | 7 |
 | GitLab | 5 |
 | Reddit | 5 |
 | Stripe | 5 |
@@ -63,6 +63,7 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 
 | Date | New postings | Remote | Top skill |
 | --- | --- | --- | --- |
+| 2026-12-29 | 1 | 0% | — |
 | 2026-12-28 | 1 | 100% | — |
 | 2026-12-27 | 1 | 100% | — |
 | 2026-12-26 | 0 | — | — |
@@ -92,4 +93,3 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 | 2026-12-02 | 9 | 67% | ai |
 | 2026-12-01 | 1 | 100% | — |
 | 2026-11-30 | — | — | — |
-| 2026-11-29 | 1 | 100% | — |

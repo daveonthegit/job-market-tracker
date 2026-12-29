@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T20:53:26.188Z",
+  "sources": [
+    {
+      "source": "greenhouse",
+      "fetched": 2864,
+      "matched": 29,
+      "new": 1
+    },
+    {
+      "source": "lever",
+      "fetched": 329,
+      "matched": 2,
+      "new": 0
+    },
+    {
+      "source": "remotive",
+      "fetched": 10,
+      "matched": 3,
+      "new": 0
+    },
+    {
+      "source": "arbeitnow",
+      "fetched": 900,
+      "matched": 4,
+      "new": 0
+    },
+    {
+      "source": "hn",
+      "fetched": 146,
+      "matched": 36,
+      "new": 0
+    }
+  ],
+  "postings": [
+    {
+      "id": "greenhouse:gusto:8243505",
+      "source": "greenhouse",
+      "company": "Gusto, Inc.",
+      "title": "Senior Staff Software Engineer, Money Group",
+      "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, ON - Hybrid",
+      "remote": false,
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8243505",
+      "postedAt": "2026-12-29T16:45:39.000Z",
+      "tags": []
+    }
+  ]
+}
