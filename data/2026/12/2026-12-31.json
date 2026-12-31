@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T20:37:25.858Z",
+  "sources": [
+    {
+      "source": "greenhouse",
+      "fetched": 2851,
+      "matched": 29,
+      "new": 0
+    },
+    {
+      "source": "lever",
+      "fetched": 328,
+      "matched": 2,
+      "new": 0
+    },
+    {
+      "source": "remotive",
+      "fetched": 9,
+      "matched": 2,
+      "new": 0
+    },
+    {
+      "source": "arbeitnow",
+      "fetched": 900,
+      "matched": 1,
+      "new": 0
+    },
+    {
+      "source": "hn",
+      "fetched": 146,
+      "matched": 36,
+      "new": 0
+    }
+  ],
+  "postings": []
+}
