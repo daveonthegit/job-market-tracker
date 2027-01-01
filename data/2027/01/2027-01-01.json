@@ -1,0 +1,62 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T20:56:38.327Z",
+  "sources": [
+    {
+      "source": "greenhouse",
+      "fetched": 2839,
+      "matched": 30,
+      "new": 1
+    },
+    {
+      "source": "lever",
+      "fetched": 328,
+      "matched": 2,
+      "new": 0
+    },
+    {
+      "source": "remotive",
+      "fetched": 9,
+      "matched": 2,
+      "new": 0
+    },
+    {
+      "source": "arbeitnow",
+      "fetched": 899,
+      "matched": 2,
+      "new": 1
+    },
+    {
+      "source": "hn",
+      "fetched": 146,
+      "matched": 24,
+      "new": 0
+    }
+  ],
+  "postings": [
+    {
+      "id": "greenhouse:dropbox:8522670",
+      "source": "greenhouse",
+      "company": "Dropbox",
+      "title": "Infrastructure Software Engineer, Fleet Automation",
+      "location": "Remote - US: Select locations",
+      "remote": true,
+      "url": "https://jobs.dropbox.com/listing/8522670?gh_jid=8522670",
+      "postedAt": "2026-12-31T20:51:35.000Z",
+      "tags": []
+    },
+    {
+      "id": "arbeitnow:senior-software-engineer-typescript-rust-united-kingdom-79795",
+      "source": "arbeitnow",
+      "company": "Reactive Markets",
+      "title": "Senior Software Engineer (Typescript / Rust)",
+      "location": "Remote",
+      "remote": true,
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/reactive-markets/senior-software-engineer-typescript-rust-united-kingdom-79795",
+      "postedAt": "2027-01-01T03:40:14.000Z",
+      "tags": [
+        "engineering"
+      ]
+    }
+  ]
+}

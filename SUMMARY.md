@@ -1,22 +1,25 @@
 # Job market summary
 
-_Generated automatically from `data/` for **2026-12-31**. Do not edit by hand._
+_Generated automatically from `data/` for **2027-01-01**. Do not edit by hand._
 
-**0 new postings** today matched the search criteria in [`config/criteria.json`](config/criteria.json) and had not been seen on any earlier day.
+**2 new postings** today matched the search criteria in [`config/criteria.json`](config/criteria.json) and had not been seen on any earlier day.
 
 ## Sources today
 
 | Source | Fetched | Matched criteria | New |
 | --- | --- | --- | --- |
-| greenhouse | 2851 | 29 | 0 |
+| greenhouse | 2839 | 30 | 1 |
 | lever | 328 | 2 | 0 |
 | remotive | 9 | 2 | 0 |
-| arbeitnow | 900 | 1 | 0 |
-| hn | 146 | 36 | 0 |
+| arbeitnow | 899 | 2 | 1 |
+| hn | 146 | 24 | 0 |
 
 ## Top companies today
 
-_No new postings today._
+| Company | New postings |
+| --- | --- |
+| Dropbox | 1 |
+| Reactive Markets | 1 |
 
 ## Top skills (last 30 days)
 
@@ -24,21 +27,21 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 
 | Skill | Postings |
 | --- | --- |
-| ai | 15 |
-| node | 4 |
+| ai | 14 |
 | python | 4 |
-| react | 4 |
 | go | 3 |
+| node | 3 |
+| react | 3 |
+| typescript | 3 |
 | ml | 2 |
 | next.js | 2 |
 | postgres | 2 |
-| typescript | 2 |
+| rust | 2 |
 | .net | 1 |
 | angular | 1 |
 | aws | 1 |
 | golang | 1 |
 | java | 1 |
-| php | 1 |
 
 ## Top companies (last 30 days)
 
@@ -50,7 +53,7 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 | GitLab | 5 |
 | Reddit | 5 |
 | Stripe | 5 |
-| Dropbox | 3 |
+| Dropbox | 4 |
 | Ideasoft | 3 |
 | Lithic | 3 |
 | LangChain | 2 |
@@ -61,6 +64,7 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 
 | Date | New postings | Remote | Top skill |
 | --- | --- | --- | --- |
+| 2027-01-01 | 2 | 100% | rust |
 | 2026-12-31 | 0 | — | — |
 | 2026-12-30 | 2 | 0% | — |
 | 2026-12-29 | 1 | 0% | — |
@@ -90,4 +94,3 @@ Mentions in posting titles and source tags (descriptions are not fetched).
 | 2026-12-05 | 1 | 100% | ai |
 | 2026-12-04 | 2 | 50% | — |
 | 2026-12-03 | 15 | 40% | ai |
-| 2026-12-02 | 9 | 67% | ai |
